@@ -1,0 +1,99 @@
+name: 检查 SUMMARY.md 结构
+
+on:
+  push:
+    paths:
+      - '**/*.md'
+      - 'SUMMARY.md'
+  pull_request:
+    paths:
+      - '**/*.md'
+      - 'SUMMARY.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+
+      - name: 校验目录覆盖与文件存在性
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const child_process = require('child_process');
+
+            if (!fs.existsSync('SUMMARY.md')) {
+              core.setFailed('缺少 SUMMARY.md。');
+              return;
+            }
+
+            const summary = fs.readFileSync('SUMMARY.md', 'utf8');
+            const refs = new Set();
+            const missing = [];
+            for (const match of summary.matchAll(/\(([^)]*\.md)\)/g)) {
+              const target = match[1].split('#')[0];
+              refs.add(target);
+              if (!fs.existsSync(target)) missing.push(target);
+            }
+
+            const tracked = child_process
+              .execSync("git ls-files '*.md'", { encoding: 'utf8' })
+              .trim()
+              .split('\n')
+              .filter(Boolean);
+
+            const allowed = new Set(['SUMMARY.md', 'AGENTS.md']);
+            const skipped = /^\.(github|work)\/|^tools\/|^en\//;
+            const unreferenced = tracked.filter(
+              file => !refs.has(file) && !allowed.has(file) && !skipped.test(file)
+            );
+
+            if (missing.length || unreferenced.length) {
+              const lines = [];
+              if (missing.length) {
+                lines.push('SUMMARY.md 引用的文件不存在：', '');
+                lines.push(...missing.map(file => `- \`${file}\``), '');
+              }
+              if (unreferenced.length) {
+                lines.push('未被 SUMMARY.md 引用的 Markdown 文件：', '');
+                lines.push(...unreferenced.map(file => `- \`${file}\``), '');
+              }
+              const body = lines.join('\n');
+              core.error(body);
+
+              const title = 'SUMMARY.md 结构缺陷';
+              const { data: issues } = await github.rest.issues.listForRepo({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                state: 'open',
+                per_page: 100
+              });
+              const existing = issues.find(issue => issue.title === title);
+              if (existing) {
+                await github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: existing.number,
+                  body
+                });
+              } else {
+                await github.rest.issues.create({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  title,
+                  body
+                });
+              }
+              core.setFailed(
+                `结构缺陷：${missing.length} 个缺失文件，${unreferenced.length} 个未引用文件。`
+              );
+            } else {
+              core.info(`SUMMARY.md 覆盖 ${refs.size} 个文件，结构完整。`);
+            }

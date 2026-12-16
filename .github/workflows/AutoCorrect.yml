@@ -1,0 +1,39 @@
+name: AutoCorrect 空格与标点检查
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  autocorrect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: 安装 autocorrect-node
+        run: npm install --global autocorrect-node
+
+      - name: 检查
+        continue-on-error: true
+        run: autocorrect --config .github/.autocorrectrc --lint --no-diff-bg-color '**/*.md'
+
+      - name: 自动修正
+        run: autocorrect --config .github/.autocorrectrc --fix '**/*.md'
+
+      - name: 创建或更新 PR
+        uses: peter-evans/create-pull-request@v8
+        with:
+          commit-message: "style: AutoCorrect 修正空格与标点"
+          title: "style: AutoCorrect 修正空格与标点"
+          body: 使用 AutoCorrect 修正中西文空格、全半角标点与常见笔误。
+          branch: chore/autocorrect
+          delete-branch: true

@@ -1,0 +1,29 @@
+# lychee 配置：检查正文中的外链与仓库内相对链接
+verbose = "info"
+no_progress = true
+threads = 4
+max_redirects = 10
+max_retries = 3
+max_concurrency = 16
+timeout = 30
+retry_wait_time = 3
+user_agent = "Mozilla/5.0 (compatible; NetBSD-guide-link-checker/1.0)"
+accept = ["200", "206", "429", "403", "418", "402"]
+insecure = true
+method = "get"
+
+# 只检查 Markdown 正文；代码块中的示例 URL 不作为死链判定依据
+include_verbatim = false
+skip_missing = false
+exclude_path = [".github", ".work", "en", "tools"]
+exclude = [
+  ".*localhost.*",
+  ".*127\\.0\\.0\\.1.*",
+  ".*0\\.0\\.0\\.0.*",
+  "http://ip/.*",
+  ".*example\\.invalid.*",
+]
+exclude_all_private = true
+exclude_private = true
+exclude_link_local = true
+exclude_loopback = true

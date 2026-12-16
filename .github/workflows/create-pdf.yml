@@ -1,0 +1,98 @@
+name: 创建 PDF 与 EPUB
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 安装字体与排版依赖
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            ttf-wqy-microhei ttf-wqy-zenhei fonts-noto-core fonts-noto-cjk \
+            libpango-1.0-0 libpangoft2-1.0-0 libpangocairo-1.0-0 libgdk-pixbuf-2.0-0
+
+      - name: 检出本书
+        uses: actions/checkout@v5
+        with:
+          path: NetBSD-guide
+
+      - name: 检出 gitbook-pdf-export
+        uses: actions/checkout@v5
+        with:
+          repository: FreeBSD-Ask/gitbook-pdf-export
+          path: pdf-generator
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: 安装 Python 依赖
+        run: pip install -r pdf-generator/requirements.txt
+
+      - name: 适配封面文字与元数据
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+
+          path = Path('pdf-generator/start.html')
+          soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+
+          if soup.title:
+              soup.title.string = 'NetBSD 指南'
+          for meta, value in (
+              ('author', '非官方中文译本'),
+              ('description', 'The NetBSD Guide 的非官方中文译本'),
+              ('keywords', 'NetBSD, UNIX, 中文译本'),
+          ):
+              node = soup.find('meta', attrs={'name': meta})
+              if node:
+                  node['content'] = value
+
+          for text in soup.find_all(string=True):
+              if text.parent and text.parent.name in ('style', 'script'):
+                  continue
+              new = str(text)
+              new = new.replace('FreeBSD 中文社区文档', 'NetBSD 指南')
+              new = new.replace('FreeBSD 中文社区', '非官方中文译本')
+              new = new.replace('FreeBSD', 'NetBSD')
+              if new != str(text):
+                  text.replace_with(new)
+
+          path.write_text(str(soup), encoding='utf-8')
+          PY
+
+      - name: 生成 PDF、EPUB 与 DOCX
+        working-directory: pdf-generator
+        run: |
+          python mdconv.py ../NetBSD-guide \
+            --title 'NetBSD 指南' \
+            --author '非官方中文译本' \
+            --language zh-CN
+
+      - name: 重命名产物
+        shell: bash
+        run: |
+          set -euo pipefail
+          day=$(date +'%Y.%m.%d')
+          cd pdf-generator/build
+          for ext in pdf epub docx; do
+            [ -f "final.$ext" ] && mv "final.$ext" "NetBSD-guide-$day.$ext"
+          done
+
+      - name: 上传产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: NetBSD-guide-pdf
+          path: |
+            pdf-generator/build/NetBSD-guide-*.pdf
+            pdf-generator/build/NetBSD-guide-*.epub
+            pdf-generator/build/NetBSD-guide-*.docx
+          if-no-files-found: error

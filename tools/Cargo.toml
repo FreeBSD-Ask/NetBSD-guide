@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["nbguide-convert", "nbguide-qa", "nbguide-sync"]
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.85"
+license = "BSD-2-Clause"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"

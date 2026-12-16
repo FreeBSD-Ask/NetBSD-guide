@@ -1,0 +1,24 @@
+# AutoCorrect 配置：只处理正文，不改代码块
+rules:
+  space-word: 1
+  space-punctuation: 1
+  space-bracket: 1
+  space-backticks: 1
+  space-dash: 0
+  space-dollar: 0
+  fullwidth: 1
+  no-space-fullwidth: 1
+  no-space-fullwidth-quote: 1
+  halfwidth-word: 1
+  halfwidth-punctuation: 1
+  spellcheck: 0
+
+context:
+  codeblock: 0
+
+spellcheck:
+  words: {}
+
+fileTypes:
+  markdown: markdown
+  md: markdown

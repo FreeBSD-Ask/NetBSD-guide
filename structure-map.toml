@@ -1,0 +1,1783 @@
+[[chapter]]
+source = "preface.xml"
+dir = "preface"
+number = ""
+title = "Purpose of this guide"
+readme = "preface/README.md"
+section = []
+
+[[chapter]]
+source = "chap-intro.xml"
+dir = "chap-intro"
+number = "1"
+title = "What is NetBSD?"
+readme = "chap-intro/README.md"
+
+[[chapter.section]]
+id = "chap-intro-story"
+number = "1.1"
+title = "The story of NetBSD"
+path = "chap-intro/1.1.-the-story-of-netbsd.md"
+
+[[chapter.section]]
+id = "chap-intro-features"
+number = "1.2"
+title = "NetBSD features"
+path = "chap-intro/1.2.-netbsd-features.md"
+
+[[chapter.section]]
+id = "chap-intro-platforms"
+number = "1.3"
+title = "Supported platforms"
+path = "chap-intro/1.3.-supported-platforms.md"
+
+[[chapter.section]]
+id = "chap-intro-target-users"
+number = "1.4"
+title = "NetBSD's target users"
+path = "chap-intro/1.4.-netbsd-s-target-users.md"
+
+[[chapter.section]]
+id = "chap-intro-applications"
+number = "1.5"
+title = "Applications for NetBSD"
+path = "chap-intro/1.5.-applications-for-netbsd.md"
+
+[[chapter.section]]
+id = "chap-intro-howto-get"
+number = "1.6"
+title = "How to get NetBSD"
+path = "chap-intro/1.6.-how-to-get-netbsd.md"
+
+[[chapter]]
+source = "chap-inst.xml"
+dir = "chap-inst"
+number = "2"
+title = "Installing NetBSD: Preliminary considerations and preparations"
+readme = "chap-inst/README.md"
+
+[[chapter.section]]
+id = "chap-inst-considerations"
+number = "2.1"
+title = "Preliminary considerations"
+path = "chap-inst/2.1.-preliminary-considerations.md"
+
+[[chapter.section]]
+id = "chap-Install-preps"
+number = "2.2"
+title = "Install preparations"
+path = "chap-inst/2.2.-install-preparations.md"
+
+[[chapter.section]]
+id = "chap-inst-checklist"
+number = "2.3"
+title = "Checklist"
+path = "chap-inst/2.3.-checklist.md"
+
+[[chapter]]
+source = "chap-exinst.xml"
+dir = "chap-exinst"
+number = "3"
+title = "Example installation"
+readme = "chap-exinst/README.md"
+
+[[chapter.section]]
+id = "exinst-intro"
+number = "3.1"
+title = "Introduction"
+path = "chap-exinst/3.1.-introduction.md"
+
+[[chapter.section]]
+id = "exinst-process"
+number = "3.2"
+title = "The installation process"
+path = "chap-exinst/3.2.-the-installation-process.md"
+
+[[chapter.section]]
+id = "exinst-kbd"
+number = "3.3"
+title = "Keyboard layout"
+path = "chap-exinst/3.3.-keyboard-layout.md"
+
+[[chapter.section]]
+id = "exinst-starting"
+number = "3.4"
+title = "Starting the installation"
+path = "chap-exinst/3.4.-starting-the-installation.md"
+
+[[chapter.section]]
+id = "exinst-partitions"
+number = "3.5"
+title = "MBR partitions"
+path = "chap-exinst/3.5.-mbr-partitions.md"
+
+[[chapter.section]]
+id = "exinst-disklabel"
+number = "3.6"
+title = "Disklabel partitions"
+path = "chap-exinst/3.6.-disklabel-partitions.md"
+
+[[chapter.section]]
+id = "exinst-diskname"
+number = "3.7"
+title = "Setting the disk name"
+path = "chap-exinst/3.7.-setting-the-disk-name.md"
+
+[[chapter.section]]
+id = "exinst-last-chance"
+number = "3.8"
+title = "Last chance!"
+path = "chap-exinst/3.8.-last-chance.md"
+
+[[chapter.section]]
+id = "exinst-disk-preparation-process"
+number = "3.9"
+title = "The disk preparation process"
+path = "chap-exinst/3.9.-the-disk-preparation-process.md"
+
+[[chapter.section]]
+id = "exinst-type"
+number = "3.10"
+title = "Installation type"
+path = "chap-exinst/3.10.-installation-type.md"
+
+[[chapter.section]]
+id = "exinst-choose-medium"
+number = "3.11"
+title = "Choosing the installation medium"
+path = "chap-exinst/3.11.-choosing-the-installation-medium.md"
+
+[[chapter.section]]
+id = "exinst-extract-sets"
+number = "3.12"
+title = "Extracting sets"
+path = "chap-exinst/3.12.-extracting-sets.md"
+
+[[chapter.section]]
+id = "exinst-system-configuration"
+number = "3.13"
+title = "System configuration"
+path = "chap-exinst/3.13.-system-configuration.md"
+
+[[chapter.section]]
+id = "exinst-finishing"
+number = "3.14"
+title = "Finishing the installation"
+path = "chap-exinst/3.14.-finishing-the-installation.md"
+
+[[chapter]]
+source = "chap-upgrading.xml"
+dir = "chap-upgrading"
+number = "4"
+title = "Upgrading NetBSD"
+readme = "chap-upgrading/README.md"
+
+[[chapter.section]]
+id = "upgrading-sysinst"
+number = "4.1"
+title = "Using sysinst"
+path = "chap-upgrading/4.1.-using-sysinst.md"
+
+[[chapter.section]]
+id = "using-sysupgrade"
+number = "4.2"
+title = "Using sysupgrade"
+path = "chap-upgrading/4.2.-using-sysupgrade.md"
+
+[[chapter]]
+source = "chap-boot.xml"
+dir = "chap-boot"
+number = "5"
+title = "The first steps on NetBSD"
+readme = "chap-boot/README.md"
+
+[[chapter.section]]
+id = "chap-boot-problems"
+number = "5.1"
+title = "Troubleshooting"
+path = "chap-boot/5.1.-troubleshooting.md"
+
+[[chapter.section]]
+id = "chap-boot-man-command"
+number = "5.2"
+title = "The man command"
+path = "chap-boot/5.2.-the-man-command.md"
+
+[[chapter.section]]
+id = "chap-boot-editing"
+number = "5.3"
+title = "Editing configuration files"
+path = "chap-boot/5.3.-editing-configuration-files.md"
+
+[[chapter.section]]
+id = "chap-boot-login"
+number = "5.4"
+title = "Login"
+path = "chap-boot/5.4.-login.md"
+
+[[chapter.section]]
+id = "chap-boot-change-root-password"
+number = "5.5"
+title = "Changing the root password"
+path = "chap-boot/5.5.-changing-the-root-password.md"
+
+[[chapter.section]]
+id = "chap-boot-adding-users"
+number = "5.6"
+title = "Adding users"
+path = "chap-boot/5.6.-adding-users.md"
+
+[[chapter.section]]
+id = "chap-boot-shadow-passwords"
+number = "5.7"
+title = "Shadow passwords"
+path = "chap-boot/5.7.-shadow-passwords.md"
+
+[[chapter.section]]
+id = "chap-boot-keyboard-layout"
+number = "5.8"
+title = "Changing the keyboard layout"
+path = "chap-boot/5.8.-changing-the-keyboard-layout.md"
+
+[[chapter.section]]
+id = "chap-boot-system-time"
+number = "5.9"
+title = "System time"
+path = "chap-boot/5.9.-system-time.md"
+
+[[chapter.section]]
+id = "chap-boot-ssh"
+number = "5.10"
+title = "Secure Shell (ssh1)"
+path = "chap-boot/5.10.-secure-shell-ssh1.md"
+
+[[chapter.section]]
+id = "chap-boot-rc-conf"
+number = "5.11"
+title = "Basic configuration in /etc/rc.conf"
+path = "chap-boot/5.11.-basic-configuration-in-etc-rc-conf.md"
+
+[[chapter.section]]
+id = "chap-boot-networkbasics"
+number = "5.12"
+title = "Basic network settings"
+path = "chap-boot/5.12.-basic-network-settings.md"
+
+[[chapter.section]]
+id = "chap-boot-mount-cdrom"
+number = "5.13"
+title = "Mounting a CD-ROM"
+path = "chap-boot/5.13.-mounting-a-cd-rom.md"
+
+[[chapter.section]]
+id = "chap-boot-mount-floppy"
+number = "5.14"
+title = "Mounting a floppy"
+path = "chap-boot/5.14.-mounting-a-floppy.md"
+
+[[chapter.section]]
+id = "chap-boot-pkgsrc"
+number = "5.15"
+title = "Installing additional software"
+path = "chap-boot/5.15.-installing-additional-software.md"
+
+[[chapter.section]]
+id = "chap-boot-security"
+number = "5.16"
+title = "Security alerts"
+path = "chap-boot/5.16.-security-alerts.md"
+
+[[chapter.section]]
+id = "chap-boot-rebooting"
+number = "5.17"
+title = "Stopping and rebooting the system"
+path = "chap-boot/5.17.-stopping-and-rebooting-the-system.md"
+
+[[chapter]]
+source = "chap-edit.xml"
+dir = "chap-edit"
+number = "6"
+title = "Editing"
+readme = "chap-edit/README.md"
+
+[[chapter.section]]
+id = "chap-edit-vi-tut"
+number = "6.1"
+title = "Introducing vi"
+path = "chap-edit/6.1.-introducing-vi.md"
+
+[[chapter.section]]
+id = "chap-edit-configuring-vi"
+number = "6.2"
+title = "Configuring vi"
+path = "chap-edit/6.2.-configuring-vi.md"
+
+[[chapter.section]]
+id = "chap-edit-using-tags"
+number = "6.3"
+title = "Using tags with vi"
+path = "chap-edit/6.3.-using-tags-with-vi.md"
+
+[[chapter]]
+source = "chap-rc.xml"
+dir = "chap-rc"
+number = "7"
+title = "The rc.d System"
+readme = "chap-rc/README.md"
+
+[[chapter.section]]
+id = "chap-rc-configuration"
+number = "7.1"
+title = "Basics"
+path = "chap-rc/7.1.-basics.md"
+
+[[chapter.section]]
+id = "chap-rc-scripts"
+number = "7.2"
+title = "The rc.d Scripts"
+path = "chap-rc/7.2.-the-rc-d-scripts.md"
+
+[[chapter.section]]
+id = "chap-rc-rcorder"
+number = "7.3"
+title = "The Role of rcorder and rc.d Scripts"
+path = "chap-rc/7.3.-the-role-of-rcorder-and-rc-d-scripts.md"
+
+[[chapter.section]]
+id = "chap-rc-reading"
+number = "7.4"
+title = "Additional Reading"
+path = "chap-rc/7.4.-additional-reading.md"
+
+[[chapter]]
+source = "chap-cons.xml"
+dir = "chap-cons"
+number = "8"
+title = "Console drivers"
+readme = "chap-cons/README.md"
+
+[[chapter.section]]
+id = "chap-cons-wscons"
+number = "8.1"
+title = "wscons"
+path = "chap-cons/8.1.-wscons.md"
+
+[[chapter]]
+source = "chap-x.xml"
+dir = "chap-x"
+number = "9"
+title = "The X Window System"
+readme = "chap-x/README.md"
+
+[[chapter.section]]
+id = "chap-x-whats-x"
+number = "9.1"
+title = "What is X11 / Xorg?"
+path = "chap-x/9.1.-what-is-x11-xorg.md"
+
+[[chapter.section]]
+id = "chap-x-configuration"
+number = "9.2"
+title = "Configuration"
+path = "chap-x/9.2.-configuration.md"
+
+[[chapter.section]]
+id = "chap-x-keyboard"
+number = "9.3"
+title = "The keyboard"
+path = "chap-x/9.3.-the-keyboard.md"
+
+[[chapter.section]]
+id = "chap-x-monitor"
+number = "9.4"
+title = "The monitor"
+path = "chap-x/9.4.-the-monitor.md"
+
+[[chapter.section]]
+id = "chap-x-starting-x"
+number = "9.5"
+title = "Starting X"
+path = "chap-x/9.5.-starting-x.md"
+
+[[chapter.section]]
+id = "chap-x-customizing"
+number = "9.6"
+title = "Customizing X"
+path = "chap-x/9.6.-customizing-x.md"
+
+[[chapter.section]]
+id = "chap-x-other-window-managers"
+number = "9.7"
+title = "Other window managers or desktop environments"
+path = "chap-x/9.7.-other-window-managers-or-desktop-environments.md"
+
+[[chapter.section]]
+id = "chap-x-xdm"
+number = "9.8"
+title = "Graphical login with xdm"
+path = "chap-x/9.8.-graphical-login-with-xdm.md"
+
+[[chapter.section]]
+id = "chap-x-multiple-servers"
+number = "9.9"
+title = "Using multiple or remote X servers"
+path = "chap-x/9.9.-using-multiple-or-remote-x-servers.md"
+
+[[chapter.section]]
+id = "chap-x-further-resources"
+number = "9.10"
+title = "Further resources"
+path = "chap-x/9.10.-further-resources.md"
+
+[[chapter]]
+source = "chap-audio.xml"
+dir = "chap-audio"
+number = "10"
+title = "Audio"
+readme = "chap-audio/README.md"
+
+[[chapter.section]]
+id = "chap-audio-configuring-device"
+number = "10.1"
+title = "Configuring the default audio device"
+path = "chap-audio/10.1.-configuring-the-default-audio-device.md"
+
+[[chapter.section]]
+id = "chap-audio-configuring-mixer"
+number = "10.2"
+title = "Configuring the mixer and volume"
+path = "chap-audio/10.2.-configuring-the-mixer-and-volume.md"
+
+[[chapter.section]]
+id = "chap-audio-pad"
+number = "10.3"
+title = "Pseudo audio devices"
+path = "chap-audio/10.3.-pseudo-audio-devices.md"
+
+[[chapter.section]]
+id = "chap-audio-iocmds"
+number = "10.4"
+title = "Recording and playback commands"
+path = "chap-audio/10.4.-recording-and-playback-commands.md"
+
+[[chapter.section]]
+id = "chap-audio-midi"
+number = "10.5"
+title = "MIDI support"
+path = "chap-audio/10.5.-midi-support.md"
+
+[[chapter.section]]
+id = "chap-audio-hdaudio"
+number = "10.6"
+title = "Intel HD Audio devices"
+path = "chap-audio/10.6.-intel-hd-audio-devices.md"
+
+[[chapter]]
+source = "chap-power.xml"
+dir = "chap-power"
+number = "11"
+title = "Power management"
+readme = "chap-power/README.md"
+
+[[chapter.section]]
+id = "chap-power-basic-commands"
+number = "11.1"
+title = "Basic power management commands"
+path = "chap-power/11.1.-basic-power-management-commands.md"
+
+[[chapter.section]]
+id = "chap-power-sensors-and-monitoring"
+number = "11.2"
+title = "Sensors and monitoring"
+path = "chap-power/11.2.-sensors-and-monitoring.md"
+
+[[chapter.section]]
+id = "chap-power-powerd"
+number = "11.3"
+title = "An introduction to powerd"
+path = "chap-power/11.3.-an-introduction-to-powerd.md"
+
+[[chapter]]
+source = "chap-print.xml"
+dir = "chap-print"
+number = "12"
+title = "Printing"
+readme = "chap-print/README.md"
+
+[[chapter.section]]
+id = "chap-print-daemon"
+number = "12.1"
+title = "Enabling the printer daemon"
+path = "chap-print/12.1.-enabling-the-printer-daemon.md"
+
+[[chapter.section]]
+id = "chap-print-printcap"
+number = "12.2"
+title = "Configuring /etc/printcap"
+path = "chap-print/12.2.-configuring-etc-printcap.md"
+
+[[chapter.section]]
+id = "chap-print-ghostscript"
+number = "12.3"
+title = "Configuring Ghostscript"
+path = "chap-print/12.3.-configuring-ghostscript.md"
+
+[[chapter.section]]
+id = "chap-print-management"
+number = "12.4"
+title = "Printer management commands"
+path = "chap-print/12.4.-printer-management-commands.md"
+
+[[chapter.section]]
+id = "chap-print-remote"
+number = "12.5"
+title = "Remote printing"
+path = "chap-print/12.5.-remote-printing.md"
+
+[[chapter]]
+source = "chap-rmmedia.xml"
+dir = "chap-rmmedia"
+number = "13"
+title = "Using removable media"
+readme = "chap-rmmedia/README.md"
+
+[[chapter.section]]
+id = "using-usb-flash-drives"
+number = "13.1"
+title = "Initializing and using USB flash drives"
+path = "chap-rmmedia/13.1.-initializing-and-using-usb-flash-drives.md"
+
+[[chapter.section]]
+id = "using-floppies"
+number = "13.2"
+title = "Initializing and using floppy disks"
+path = "chap-rmmedia/13.2.-initializing-and-using-floppy-disks.md"
+
+[[chapter.section]]
+id = "using-zips"
+number = "13.3"
+title = "How to use a ZIP disk"
+path = "chap-rmmedia/13.3.-how-to-use-a-zip-disk.md"
+
+[[chapter.section]]
+id = "cdrom"
+number = "13.4"
+title = "Reading data CDs with NetBSD"
+path = "chap-rmmedia/13.4.-reading-data-cds-with-netbsd.md"
+
+[[chapter.section]]
+id = "multisession"
+number = "13.5"
+title = "Reading multi-session CDs with NetBSD"
+path = "chap-rmmedia/13.5.-reading-multi-session-cds-with-netbsd.md"
+
+[[chapter.section]]
+id = "cdrom-users"
+number = "13.6"
+title = "Allowing normal users to access CDs"
+path = "chap-rmmedia/13.6.-allowing-normal-users-to-access-cds.md"
+
+[[chapter.section]]
+id = "vnconfig"
+number = "13.7"
+title = "Mounting an ISO image"
+path = "chap-rmmedia/13.7.-mounting-an-iso-image.md"
+
+[[chapter.section]]
+id = "cdrom-video"
+number = "13.8"
+title = "Using video CDs with NetBSD"
+path = "chap-rmmedia/13.8.-using-video-cds-with-netbsd.md"
+
+[[chapter.section]]
+id = "cdrom-audio"
+number = "13.9"
+title = "Using audio CDs with NetBSD"
+path = "chap-rmmedia/13.9.-using-audio-cds-with-netbsd.md"
+
+[[chapter.section]]
+id = "create-mpeg3"
+number = "13.10"
+title = "Creating an MP3 (MPEG layer 3) file from an audio CD"
+path = "chap-rmmedia/13.10.-creating-an-mp3-mpeg-layer-3-file-from-an-audio-cd.md"
+
+[[chapter.section]]
+id = "cdr"
+number = "13.11"
+title = "Using a CD-R writer with data CDs"
+path = "chap-rmmedia/13.11.-using-a-cd-r-writer-with-data-cds.md"
+
+[[chapter.section]]
+id = "cdr-audio"
+number = "13.12"
+title = "Using a CD-R writer to create audio CDs"
+path = "chap-rmmedia/13.12.-using-a-cd-r-writer-to-create-audio-cds.md"
+
+[[chapter.section]]
+id = "cdr-mp3"
+number = "13.13"
+title = "Creating an audio CD from MP3s"
+path = "chap-rmmedia/13.13.-creating-an-audio-cd-from-mp3s.md"
+
+[[chapter.section]]
+id = "copy-audio-cd"
+number = "13.14"
+title = "Copying an audio CD"
+path = "chap-rmmedia/13.14.-copying-an-audio-cd.md"
+
+[[chapter.section]]
+id = "copy-cd"
+number = "13.15"
+title = "Copying a data CD with two drives"
+path = "chap-rmmedia/13.15.-copying-a-data-cd-with-two-drives.md"
+
+[[chapter.section]]
+id = "cdrw"
+number = "13.16"
+title = "Using CD-RW rewritables"
+path = "chap-rmmedia/13.16.-using-cd-rw-rewritables.md"
+
+[[chapter.section]]
+id = "dvd"
+number = "13.17"
+title = "DVD support"
+path = "chap-rmmedia/13.17.-dvd-support.md"
+
+[[chapter.section]]
+id = "iso-data"
+number = "13.18"
+title = "Creating ISO images from a CD"
+path = "chap-rmmedia/13.18.-creating-iso-images-from-a-cd.md"
+
+[[chapter.section]]
+id = "iso-info"
+number = "13.19"
+title = "Getting volume information from CDs and ISO images"
+path = "chap-rmmedia/13.19.-getting-volume-information-from-cds-and-iso-images.md"
+
+[[chapter]]
+source = "chap-cgd.xml"
+dir = "chap-cgd"
+number = "14"
+title = "The cryptographic device driver (CGD)"
+readme = "chap-cgd/README.md"
+
+[[chapter.section]]
+id = "chap-cgd-overview"
+number = "14.1"
+title = "Overview"
+path = "chap-cgd/14.1.-overview.md"
+
+[[chapter.section]]
+id = "chap-cgd-components"
+number = "14.2"
+title = "Components of the Crypto-Graphic Disk system"
+path = "chap-cgd/14.2.-components-of-the-crypto-graphic-disk-system.md"
+
+[[chapter.section]]
+id = "chap-cgd-example"
+number = "14.3"
+title = "Example: encrypting your disk"
+path = "chap-cgd/14.3.-example-encrypting-your-disk.md"
+
+[[chapter.section]]
+id = "cryptocds"
+number = "14.4"
+title = "Example: encrypted CDs/DVDs"
+path = "chap-cgd/14.4.-example-encrypted-cds-dvds.md"
+
+[[chapter.section]]
+id = "cryptoiscsi"
+number = "14.5"
+title = "Example: encrypted iSCSI devices"
+path = "chap-cgd/14.5.-example-encrypted-iscsi-devices.md"
+
+[[chapter.section]]
+id = "chap-cgd-suggestions"
+number = "14.6"
+title = "Suggestions and Warnings"
+path = "chap-cgd/14.6.-suggestions-and-warnings.md"
+
+[[chapter.section]]
+id = "chap-cgd-further"
+number = "14.7"
+title = "Further Reading"
+path = "chap-cgd/14.7.-further-reading.md"
+
+[[chapter]]
+source = "chap-ccd.xml"
+dir = "chap-ccd"
+number = "15"
+title = "Concatenated Disk Device (CCD) configuration"
+readme = "chap-ccd/README.md"
+
+[[chapter.section]]
+id = "chap-ccd-install-physical-media"
+number = "15.1"
+title = "Install physical media"
+path = "chap-ccd/15.1.-install-physical-media.md"
+
+[[chapter.section]]
+id = "chap-ccd-configuring-kernel"
+number = "15.2"
+title = "Configure Kernel Support"
+path = "chap-ccd/15.2.-configure-kernel-support.md"
+
+[[chapter.section]]
+id = "chap-ccd-disklabel-volume"
+number = "15.3"
+title = "Disklabel each volume member of the CCD"
+path = "chap-ccd/15.3.-disklabel-each-volume-member-of-the-ccd.md"
+
+[[chapter.section]]
+id = "chap-ccd-configure"
+number = "15.4"
+title = "Configure the CCD"
+path = "chap-ccd/15.4.-configure-the-ccd.md"
+
+[[chapter.section]]
+id = "chap-ccd-initialize-device"
+number = "15.5"
+title = "Initialize the CCD device"
+path = "chap-ccd/15.5.-initialize-the-ccd-device.md"
+
+[[chapter.section]]
+id = "chap-ccd-create-ufs-filesystem"
+number = "15.6"
+title = "Create a 4.2BSD/UFS filesystem on the new CCD device"
+path = "chap-ccd/15.6.-create-a-4-2bsd-ufs-filesystem-on-the-new-ccd-device.md"
+
+[[chapter.section]]
+id = "chap-ccd-mount-filesystem"
+number = "15.7"
+title = "Mount the filesystem"
+path = "chap-ccd/15.7.-mount-the-filesystem.md"
+
+[[chapter]]
+source = "chap-rf.xml"
+dir = "chap-rf"
+number = "16"
+title = "NetBSD RAIDframe"
+readme = "chap-rf/README.md"
+
+[[chapter.section]]
+id = "chap-rf-intro"
+number = "16.1"
+title = "RAIDframe Introduction"
+path = "chap-rf/16.1.-raidframe-introduction.md"
+
+[[chapter.section]]
+id = "chap-rf-initsetup"
+number = "16.2"
+title = "Setup RAIDframe Support"
+path = "chap-rf/16.2.-setup-raidframe-support.md"
+
+[[chapter.section]]
+id = "chap-rf-ex-raid1root"
+number = "16.3"
+title = "Example: RAID-1 Root Disk"
+path = "chap-rf/16.3.-example-raid-1-root-disk.md"
+
+[[chapter]]
+source = "chap-lvm.xml"
+dir = "chap-lvm"
+number = "17"
+title = "NetBSD Logical Volume Manager (LVM) configuration"
+readme = "chap-lvm/README.md"
+
+[[chapter.section]]
+id = "chap-lvm-anatomy"
+number = "17.1"
+title = "Anatomy of NetBSD Logical Volume Manager"
+path = "chap-lvm/17.1.-anatomy-of-netbsd-logical-volume-manager.md"
+
+[[chapter.section]]
+id = "chap-lvm-install-physical-media"
+number = "17.2"
+title = "Install physical media"
+path = "chap-lvm/17.2.-install-physical-media.md"
+
+[[chapter.section]]
+id = "chap-lvm-configuring-kernel"
+number = "17.3"
+title = "Configure Kernel Support"
+path = "chap-lvm/17.3.-configure-kernel-support.md"
+
+[[chapter.section]]
+id = "chap-lvm-disklabel-volume"
+number = "17.4"
+title = "Disklabel each physical volume member of the LVM"
+path = "chap-lvm/17.4.-disklabel-each-physical-volume-member-of-the-lvm.md"
+
+[[chapter.section]]
+id = "chap-lvm-pv-initialize"
+number = "17.5"
+title = "Create Physical Volumes"
+path = "chap-lvm/17.5.-create-physical-volumes.md"
+
+[[chapter.section]]
+id = "chap-lvm-vg-initialize"
+number = "17.6"
+title = "Create Volume Group"
+path = "chap-lvm/17.6.-create-volume-group.md"
+
+[[chapter.section]]
+id = "chap-lvm-lv-initialize"
+number = "17.7"
+title = "Create Logical Volume"
+path = "chap-lvm/17.7.-create-logical-volume.md"
+
+[[chapter.section]]
+id = "chap-lvm-ex-rf-raid1"
+number = "17.8"
+title = "Example: LVM with Volume groups located on raid1"
+path = "chap-lvm/17.8.-example-lvm-with-volume-groups-located-on-raid1.md"
+
+[[chapter]]
+source = "chap-pam.xml"
+dir = "chap-pam"
+number = "18"
+title = "Pluggable Authentication Modules (PAM)"
+readme = "chap-pam/README.md"
+
+[[chapter.section]]
+id = "pam-about"
+number = "18.1"
+title = "About"
+path = "chap-pam/18.1.-about.md"
+
+[[chapter.section]]
+id = "pam-intro"
+number = "18.2"
+title = "Introduction"
+path = "chap-pam/18.2.-introduction.md"
+
+[[chapter.section]]
+id = "pam-terms"
+number = "18.3"
+title = "Terms and conventions"
+path = "chap-pam/18.3.-terms-and-conventions.md"
+
+[[chapter.section]]
+id = "pam-essentials"
+number = "18.4"
+title = "PAM Essentials"
+path = "chap-pam/18.4.-pam-essentials.md"
+
+[[chapter.section]]
+id = "pam-config"
+number = "18.5"
+title = "PAM Configuration"
+path = "chap-pam/18.5.-pam-configuration.md"
+
+[[chapter.section]]
+id = "pam-modules-desc"
+number = "18.6"
+title = "PAM modules"
+path = "chap-pam/18.6.-pam-modules.md"
+
+[[chapter.section]]
+id = "pam-appl-prog"
+number = "18.7"
+title = "PAM Application Programming"
+path = "chap-pam/18.7.-pam-application-programming.md"
+
+[[chapter.section]]
+id = "pam-module-prog"
+number = "18.8"
+title = "PAM Module Programming"
+path = "chap-pam/18.8.-pam-module-programming.md"
+
+[[chapter.section]]
+id = "pam-sample-appl"
+number = "18.9"
+title = "Sample PAM Application"
+path = "chap-pam/18.9.-sample-pam-application.md"
+
+[[chapter.section]]
+id = "pam-sample-module"
+number = "18.10"
+title = "Sample PAM Module"
+path = "chap-pam/18.10.-sample-pam-module.md"
+
+[[chapter.section]]
+id = "pam-sample-conv"
+number = "18.11"
+title = "Sample PAM Conversation Function"
+path = "chap-pam/18.11.-sample-pam-conversation-function.md"
+
+[[chapter.section]]
+id = "pam-further"
+number = "18.12"
+title = "Further Reading"
+path = "chap-pam/18.12.-further-reading.md"
+
+[[chapter]]
+source = "chap-tuning.xml"
+dir = "chap-tuning"
+number = "19"
+title = "Tuning NetBSD"
+readme = "chap-tuning/README.md"
+
+[[chapter.section]]
+id = "tuning-intro"
+number = "19.1"
+title = "Introduction"
+path = "chap-tuning/19.1.-introduction.md"
+
+[[chapter.section]]
+id = "tuning-considerations"
+number = "19.2"
+title = "Tuning Considerations"
+path = "chap-tuning/19.2.-tuning-considerations.md"
+
+[[chapter.section]]
+id = "tuning-vtools"
+number = "19.3"
+title = "Visual Monitoring Tools"
+path = "chap-tuning/19.3.-visual-monitoring-tools.md"
+
+[[chapter.section]]
+id = "tuning-mtools"
+number = "19.4"
+title = "Monitoring Tools"
+path = "chap-tuning/19.4.-monitoring-tools.md"
+
+[[chapter.section]]
+id = "tuning-ntools"
+number = "19.5"
+title = "Network Tools"
+path = "chap-tuning/19.5.-network-tools.md"
+
+[[chapter.section]]
+id = "tuning-acct"
+number = "19.6"
+title = "Accounting"
+path = "chap-tuning/19.6.-accounting.md"
+
+[[chapter.section]]
+id = "tuning-kprof"
+number = "19.7"
+title = "Kernel Profiling"
+path = "chap-tuning/19.7.-kernel-profiling.md"
+
+[[chapter.section]]
+id = "tuning-system"
+number = "19.8"
+title = "System Tuning"
+path = "chap-tuning/19.8.-system-tuning.md"
+
+[[chapter.section]]
+id = "tuning-kernel"
+number = "19.9"
+title = "Kernel Tuning"
+path = "chap-tuning/19.9.-kernel-tuning.md"
+
+[[chapter]]
+source = "chap-veriexec.xml"
+dir = "chap-veriexec"
+number = "20"
+title = "NetBSD Veriexec subsystem"
+readme = "chap-veriexec/README.md"
+
+[[chapter.section]]
+id = "chap-veriexec-works"
+number = "20.1"
+title = "How it works"
+path = "chap-veriexec/20.1.-how-it-works.md"
+
+[[chapter.section]]
+id = "chap-veriexec-signature"
+number = "20.2"
+title = "Signatures file"
+path = "chap-veriexec/20.2.-signatures-file.md"
+
+[[chapter.section]]
+id = "chap-veriexec-gen-fingerprints"
+number = "20.3"
+title = "Generating fingerprints"
+path = "chap-veriexec/20.3.-generating-fingerprints.md"
+
+[[chapter.section]]
+id = "chap-veriexec-strict"
+number = "20.4"
+title = "Strict levels"
+path = "chap-veriexec/20.4.-strict-levels.md"
+
+[[chapter.section]]
+id = "chap-veriexec-layerfs"
+number = "20.5"
+title = "Veriexec and layered file systems"
+path = "chap-veriexec/20.5.-veriexec-and-layered-file-systems.md"
+
+[[chapter.section]]
+id = "chap-veriexec-kernconf"
+number = "20.6"
+title = "Kernel configuration"
+path = "chap-veriexec/20.6.-kernel-configuration.md"
+
+[[chapter]]
+source = "chap-bluetooth.xml"
+dir = "chap-bluetooth"
+number = "21"
+title = "Bluetooth on NetBSD"
+readme = "chap-bluetooth/README.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-intro"
+number = "21.1"
+title = "Introduction"
+path = "chap-bluetooth/21.1.-introduction.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-hardware"
+number = "21.2"
+title = "Supported Hardware"
+path = "chap-bluetooth/21.2.-supported-hardware.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-config"
+number = "21.3"
+title = "System Configuration"
+path = "chap-bluetooth/21.3.-system-configuration.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-hid"
+number = "21.4"
+title = "Human Interface Devices"
+path = "chap-bluetooth/21.4.-human-interface-devices.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-networking"
+number = "21.5"
+title = "Personal Area Networking"
+path = "chap-bluetooth/21.5.-personal-area-networking.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-serial"
+number = "21.6"
+title = "Serial Connections"
+path = "chap-bluetooth/21.6.-serial-connections.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-audio"
+number = "21.7"
+title = "Audio"
+path = "chap-bluetooth/21.7.-audio.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-obex"
+number = "21.8"
+title = "Object Exchange"
+path = "chap-bluetooth/21.8.-object-exchange.md"
+
+[[chapter.section]]
+id = "chap-bluetooth-trouble"
+number = "21.9"
+title = "Troubleshooting"
+path = "chap-bluetooth/21.9.-troubleshooting.md"
+
+[[chapter]]
+source = "chap-misc.xml"
+dir = "chap-misc"
+number = "22"
+title = "Miscellaneous operations"
+readme = "chap-misc/README.md"
+
+[[chapter.section]]
+id = "chap-misc-bootmanager"
+number = "22.1"
+title = "Installing the boot manager"
+path = "chap-misc/22.1.-installing-the-boot-manager.md"
+
+[[chapter.section]]
+id = "chap-misc-delete-disklabel"
+number = "22.2"
+title = "Deleting the disklabel"
+path = "chap-misc/22.2.-deleting-the-disklabel.md"
+
+[[chapter.section]]
+id = "chap-misc-speaker"
+number = "22.3"
+title = "Speaker"
+path = "chap-misc/22.3.-speaker.md"
+
+[[chapter.section]]
+id = "chap-misc-forgot-root-password"
+number = "22.4"
+title = "Forgot root password?"
+path = "chap-misc/22.4.-forgot-root-password.md"
+
+[[chapter.section]]
+id = "chap-misc-password-file-busy"
+number = "22.5"
+title = "Password file is busy?"
+path = "chap-misc/22.5.-password-file-is-busy.md"
+
+[[chapter.section]]
+id = "chap-misc-adding-new-disk"
+number = "22.6"
+title = "Adding a new hard disk"
+path = "chap-misc/22.6.-adding-a-new-hard-disk.md"
+
+[[chapter.section]]
+id = "chap-misc-howto-rebuild-devices"
+number = "22.7"
+title = "How to rebuild the devices in /dev"
+path = "chap-misc/22.7.-how-to-rebuild-the-devices-in-dev.md"
+
+[[chapter]]
+source = "chap-net-intro.xml"
+dir = "chap-net-intro"
+number = "23"
+title = "Introduction to TCP/IP Networking"
+readme = "chap-net-intro/README.md"
+
+[[chapter.section]]
+id = "chap-net-intro-audience"
+number = "23.1"
+title = "Audience"
+path = "chap-net-intro/23.1.-audience.md"
+
+[[chapter.section]]
+id = "chap-net-intro-supported-protocols"
+number = "23.2"
+title = "Supported Networking Protocols"
+path = "chap-net-intro/23.2.-supported-networking-protocols.md"
+
+[[chapter.section]]
+id = "chap-net-intro-supported-media"
+number = "23.3"
+title = "Supported Media"
+path = "chap-net-intro/23.3.-supported-media.md"
+
+[[chapter.section]]
+id = "chap-net-intro-tcpip-address"
+number = "23.4"
+title = "TCP/IP Address Format"
+path = "chap-net-intro/23.4.-tcp-ip-address-format.md"
+
+[[chapter.section]]
+id = "chap-net-intro-tcpip-subnet"
+number = "23.5"
+title = "Subnetting and Routing"
+path = "chap-net-intro/23.5.-subnetting-and-routing.md"
+
+[[chapter.section]]
+id = "chap-net-intro-nsconcepts"
+number = "23.6"
+title = "Name Service Concepts"
+path = "chap-net-intro/23.6.-name-service-concepts.md"
+
+[[chapter.section]]
+id = "ipv6-intro"
+number = "23.7"
+title = "IPv6"
+path = "chap-net-intro/23.7.-ipv6.md"
+
+[[chapter]]
+source = "chap-net-practice.xml"
+dir = "chap-net-practice"
+number = "24"
+title = "Setting up TCP/IP on NetBSD in practice"
+readme = "chap-net-practice/README.md"
+
+[[chapter.section]]
+id = "chap-net-practice-network-config"
+number = "24.1"
+title = "Overview of the network configuration files"
+path = "chap-net-practice/24.1.-overview-of-the-network-configuration-files.md"
+
+[[chapter.section]]
+id = "chap-net-practice-lan-setup"
+number = "24.2"
+title = "Connecting to common LAN setups"
+path = "chap-net-practice/24.2.-connecting-to-common-lan-setups.md"
+
+[[chapter.section]]
+id = "chap-net-practice-small-net"
+number = "24.3"
+title = "Manually creating a small LAN"
+path = "chap-net-practice/24.3.-manually-creating-a-small-lan.md"
+
+[[chapter.section]]
+id = "chap-net-practice-pppoe"
+number = "24.4"
+title = "Connecting to a home/office ISP with PPPoE"
+path = "chap-net-practice/24.4.-connecting-to-a-home-office-isp-with-pppoe.md"
+
+[[chapter.section]]
+id = "chap-net-practice-npf"
+number = "24.5"
+title = "Setting up an Internet gateway with NPF"
+path = "chap-net-practice/24.5.-setting-up-an-internet-gateway-with-npf.md"
+
+[[chapter.section]]
+id = "chap-net-practice-bridge"
+number = "24.6"
+title = "Setting up a network bridge device"
+path = "chap-net-practice/24.6.-setting-up-a-network-bridge-device.md"
+
+[[chapter.section]]
+id = "chap-net-practice-order"
+number = "24.7"
+title = "Ensuring interfaces are initialized in the correct order"
+path = "chap-net-practice/24.7.-ensuring-interfaces-are-initialized-in-the-correct-order.md"
+
+[[chapter.section]]
+id = "chap-net-practice-useful-commands"
+number = "24.8"
+title = "Some useful commands"
+path = "chap-net-practice/24.8.-some-useful-commands.md"
+
+[[chapter]]
+source = "chap-inetd.xml"
+dir = "chap-inetd"
+number = "25"
+title = "The Internet Super Server inetd"
+readme = "chap-inetd/README.md"
+
+[[chapter.section]]
+id = "chap-inetd-overview"
+number = "25.1"
+title = "Overview"
+path = "chap-inetd/25.1.-overview.md"
+
+[[chapter.section]]
+id = "chap-inetd-whats-inetd"
+number = "25.2"
+title = "What is inetd?"
+path = "chap-inetd/25.2.-what-is-inetd.md"
+
+[[chapter.section]]
+id = "chap-inetd-inetd"
+number = "25.3"
+title = "Configuring inetd - /etc/inetd.conf"
+path = "chap-inetd/25.3.-configuring-inetd-etc-inetd-conf.md"
+
+[[chapter.section]]
+id = "chap-inetd-services"
+number = "25.4"
+title = "Services - /etc/services"
+path = "chap-inetd/25.4.-services-etc-services.md"
+
+[[chapter.section]]
+id = "chap-inetd-protocols"
+number = "25.5"
+title = "Protocols - /etc/protocols"
+path = "chap-inetd/25.5.-protocols-etc-protocols.md"
+
+[[chapter.section]]
+id = "chap-inetd-rpc"
+number = "25.6"
+title = "Remote Procedure Calls (RPC) - /etc/rpc"
+path = "chap-inetd/25.6.-remote-procedure-calls-rpc-etc-rpc.md"
+
+[[chapter.section]]
+id = "chap-inetd-tcpwrap"
+number = "25.7"
+title = "Allowing and denying hosts - /etc/hosts.{allow,deny}"
+path = "chap-inetd/25.7.-allowing-and-denying-hosts-etc-hosts-allow-deny.md"
+
+[[chapter.section]]
+id = "chap-inetd-adding-service"
+number = "25.8"
+title = "Adding a Service"
+path = "chap-inetd/25.8.-adding-a-service.md"
+
+[[chapter.section]]
+id = "chap-inetd-use-or-not-use"
+number = "25.9"
+title = "When to use or not to use inetd"
+path = "chap-inetd/25.9.-when-to-use-or-not-to-use-inetd.md"
+
+[[chapter.section]]
+id = "chap-inetd-resources"
+number = "25.10"
+title = "Other Resources"
+path = "chap-inetd/25.10.-other-resources.md"
+
+[[chapter]]
+source = "chap-dns.xml"
+dir = "chap-dns"
+number = "26"
+title = "The Domain Name System"
+readme = "chap-dns/README.md"
+
+[[chapter.section]]
+id = "chap-dns-bg"
+number = "26.1"
+title = "DNS Background and Concepts"
+path = "chap-dns/26.1.-dns-background-and-concepts.md"
+
+[[chapter.section]]
+id = "chap-dns-files"
+number = "26.2"
+title = "The DNS Files"
+path = "chap-dns/26.2.-the-dns-files.md"
+
+[[chapter.section]]
+id = "chap-dns-using-dns"
+number = "26.3"
+title = "Using DNS"
+path = "chap-dns/26.3.-using-dns.md"
+
+[[chapter.section]]
+id = "chap-dns-dnscache"
+number = "26.4"
+title = "Setting up a caching only name server"
+path = "chap-dns/26.4.-setting-up-a-caching-only-name-server.md"
+
+[[chapter]]
+source = "chap-mail.xml"
+dir = "chap-mail"
+number = "27"
+title = "Mail and news"
+readme = "chap-mail/README.md"
+
+[[chapter.section]]
+id = "chap-mail-postfix"
+number = "27.1"
+title = "postfix"
+path = "chap-mail/27.1.-postfix.md"
+
+[[chapter.section]]
+id = "chap-mail-fetchmail"
+number = "27.2"
+title = "fetchmail"
+path = "chap-mail/27.2.-fetchmail.md"
+
+[[chapter.section]]
+id = "chap-mail-mutt"
+number = "27.3"
+title = "Reading and writing mail with mutt"
+path = "chap-mail/27.3.-reading-and-writing-mail-with-mutt.md"
+
+[[chapter.section]]
+id = "chap-mail-receiving"
+number = "27.4"
+title = "Strategy for receiving mail"
+path = "chap-mail/27.4.-strategy-for-receiving-mail.md"
+
+[[chapter.section]]
+id = "chap-mail-sending"
+number = "27.5"
+title = "Strategy for sending mail"
+path = "chap-mail/27.5.-strategy-for-sending-mail.md"
+
+[[chapter.section]]
+id = "chap-mail-advanced"
+number = "27.6"
+title = "Advanced mail tools"
+path = "chap-mail/27.6.-advanced-mail-tools.md"
+
+[[chapter.section]]
+id = "chap-mail-tin"
+number = "27.7"
+title = "News with tin"
+path = "chap-mail/27.7.-news-with-tin.md"
+
+[[chapter]]
+source = "chap-carp.xml"
+dir = "chap-carp"
+number = "28"
+title = "Introduction to the Common Address Redundancy Protocol (CARP)"
+readme = "chap-carp/README.md"
+
+[[chapter.section]]
+id = "chap-carp-oper"
+number = "28.1"
+title = "CARP Operation"
+path = "chap-carp/28.1.-carp-operation.md"
+
+[[chapter.section]]
+id = "chap-carp-conf"
+number = "28.2"
+title = "Configuring CARP"
+path = "chap-carp/28.2.-configuring-carp.md"
+
+[[chapter.section]]
+id = "chap-carp-carpsupport"
+number = "28.3"
+title = "Enabling CARP Support"
+path = "chap-carp/28.3.-enabling-carp-support.md"
+
+[[chapter.section]]
+id = "chap-carp-carpexample"
+number = "28.4"
+title = "CARP Example"
+path = "chap-carp/28.4.-carp-example.md"
+
+[[chapter.section]]
+id = "chap-carp-adv"
+number = "28.5"
+title = "Advanced CARP configuration"
+path = "chap-carp/28.5.-advanced-carp-configuration.md"
+
+[[chapter.section]]
+id = "chap-carp-force"
+number = "28.6"
+title = "Forcing Failover of the Master"
+path = "chap-carp/28.6.-forcing-failover-of-the-master.md"
+
+[[chapter]]
+source = "chap-net-services.xml"
+dir = "chap-net-services"
+number = "29"
+title = "Network services"
+readme = "chap-net-services/README.md"
+
+[[chapter.section]]
+id = "chap-net-services-nfs"
+number = "29.1"
+title = "The Network File System (NFS)"
+path = "chap-net-services/29.1.-the-network-file-system-nfs.md"
+
+[[chapter.section]]
+id = "chap-net-services-ntp"
+number = "29.2"
+title = "The Network Time Protocol (NTP)"
+path = "chap-net-services/29.2.-the-network-time-protocol-ntp.md"
+
+[[chapter]]
+source = "chap-virt.xml"
+dir = "chap-virt"
+number = "30"
+title = "Using virtualization: QEMU and NVMM"
+readme = "chap-virt/README.md"
+
+[[chapter.section]]
+id = "chap-virt-nvmm"
+number = "30.1"
+title = "Enabling the NetBSD Virtual Machine Monitor"
+path = "chap-virt/30.1.-enabling-the-netbsd-virtual-machine-monitor.md"
+
+[[chapter.section]]
+id = "chap-virt-qemu"
+number = "30.2"
+title = "Using QEMU with NVMM"
+path = "chap-virt/30.2.-using-qemu-with-nvmm.md"
+
+[[chapter.section]]
+id = "chap-virt-net-bridge"
+number = "30.3"
+title = "Configuring bridged networking on a NetBSD host"
+path = "chap-virt/30.3.-configuring-bridged-networking-on-a-netbsd-host.md"
+
+[[chapter.section]]
+id = "chap-virt-guest"
+number = "30.4"
+title = "Notes on using NetBSD as a guest"
+path = "chap-virt/30.4.-notes-on-using-netbsd-as-a-guest.md"
+
+[[chapter]]
+source = "chap-linux.xml"
+dir = "chap-linux"
+number = "31"
+title = "Linux emulation"
+readme = "chap-linux/README.md"
+
+[[chapter.section]]
+id = "chap-linux-setup"
+number = "31.1"
+title = "Emulation setup"
+path = "chap-linux/31.1.-emulation-setup.md"
+
+[[chapter.section]]
+id = "chap-linux-directory-structure"
+number = "31.2"
+title = "Directory structure"
+path = "chap-linux/31.2.-directory-structure.md"
+
+[[chapter.section]]
+id = "chap-linux-browser-plugins"
+number = "31.3"
+title = "Using Linux browser plugins"
+path = "chap-linux/31.3.-using-linux-browser-plugins.md"
+
+[[chapter.section]]
+id = "chap-linux-further-reading"
+number = "31.4"
+title = "Further reading"
+path = "chap-linux/31.4.-further-reading.md"
+
+[[chapter]]
+source = "chap-fetch.xml"
+dir = "chap-fetch"
+number = "32"
+title = "Obtaining the sources"
+readme = "chap-fetch/README.md"
+
+[[chapter.section]]
+id = "chap-fetch-dirs"
+number = "32.1"
+title = "Preparing directories"
+path = "chap-fetch/32.1.-preparing-directories.md"
+
+[[chapter.section]]
+id = "chap-fetch-term"
+number = "32.2"
+title = "Terminology"
+path = "chap-fetch/32.2.-terminology.md"
+
+[[chapter.section]]
+id = "chap-fetch-tarball"
+number = "32.3"
+title = "Downloading tarballs"
+path = "chap-fetch/32.3.-downloading-tarballs.md"
+
+[[chapter.section]]
+id = "chap-fetch-cvs"
+number = "32.4"
+title = "Fetching by CVS"
+path = "chap-fetch/32.4.-fetching-by-cvs.md"
+
+[[chapter]]
+source = "chap-build.xml"
+dir = "chap-build"
+number = "33"
+title = "Crosscompiling NetBSD with build.sh"
+readme = "chap-build/README.md"
+
+[[chapter.section]]
+id = "chap-build-tools"
+number = "33.1"
+title = "Building the toolchain"
+path = "chap-build/33.1.-building-the-toolchain.md"
+
+[[chapter.section]]
+id = "chap-boot-cross-config-kernel"
+number = "33.2"
+title = "Configuring the kernel manually"
+path = "chap-build/33.2.-configuring-the-kernel-manually.md"
+
+[[chapter.section]]
+id = "chap-boot-cross-compiling-kernel"
+number = "33.3"
+title = "Building the kernel manually"
+path = "chap-build/33.3.-building-the-kernel-manually.md"
+
+[[chapter.section]]
+id = "chap-boot-cross-build-kernel"
+number = "33.4"
+title = "Building the kernel with build.sh"
+path = "chap-build/33.4.-building-the-kernel-with-build-sh.md"
+
+[[chapter.section]]
+id = "chap-build-release"
+number = "33.5"
+title = "Building the userland"
+path = "chap-build/33.5.-building-the-userland.md"
+
+[[chapter.section]]
+id = "chap-build-xsrc"
+number = "33.6"
+title = "Building the X Window System"
+path = "chap-build/33.6.-building-the-x-window-system.md"
+
+[[chapter.section]]
+id = "chap-build-environment"
+number = "33.7"
+title = "Changing build behaviour"
+path = "chap-build/33.7.-changing-build-behaviour.md"
+
+[[chapter]]
+source = "chap-kernel.xml"
+dir = "chap-kernel"
+number = "34"
+title = "Compiling the kernel"
+readme = "chap-kernel/README.md"
+
+[[chapter.section]]
+id = "chap-kernel-procedure"
+number = "34.1"
+title = "Requirements and procedure"
+path = "chap-kernel/34.1.-requirements-and-procedure.md"
+
+[[chapter.section]]
+id = "chap-kernel-installing-kernel-sources"
+number = "34.2"
+title = "Installing the kernel sources"
+path = "chap-kernel/34.2.-installing-the-kernel-sources.md"
+
+[[chapter.section]]
+id = "chap-kernel-creating-kernel-configfile"
+number = "34.3"
+title = "Creating the kernel configuration file"
+path = "chap-kernel/34.3.-creating-the-kernel-configuration-file.md"
+
+[[chapter.section]]
+id = "chap-kernel-building-manually"
+number = "34.4"
+title = "Building the kernel manually"
+path = "chap-kernel/34.4.-building-the-kernel-manually.md"
+
+[[chapter.section]]
+id = "chap-kernel-build.sh"
+number = "34.5"
+title = "Building the kernel using build.sh"
+path = "chap-kernel/34.5.-building-the-kernel-using-build-sh.md"
+
+[[chapter.section]]
+id = "chap-kernel-install"
+number = "34.6"
+title = "Installing the new kernel"
+path = "chap-kernel/34.6.-installing-the-new-kernel.md"
+
+[[chapter.section]]
+id = "chap-kernel-something-wrong"
+number = "34.7"
+title = "If something went wrong"
+path = "chap-kernel/34.7.-if-something-went-wrong.md"
+
+[[chapter]]
+source = "chap-updating.xml"
+dir = "chap-updating"
+number = "35"
+title = "Updating an existing system from sources"
+readme = "chap-updating/README.md"
+
+[[chapter.section]]
+id = "updating-procedure"
+number = "35.1"
+title = "Manual build and update procedure"
+path = "chap-updating/35.1.-manual-build-and-update-procedure.md"
+
+[[chapter.section]]
+id = "updating-sysinst"
+number = "35.2"
+title = "Using sysinst"
+path = "chap-updating/35.2.-using-sysinst.md"
+
+[[chapter.section]]
+id = "updating-sysbuild-sysupgrade"
+number = "35.3"
+title = "Using sysbuild and sysupgrade"
+path = "chap-updating/35.3.-using-sysbuild-and-sysupgrade.md"
+
+[[chapter.section]]
+id = "updating-etcupdate"
+number = "35.4"
+title = "More details about the updating of configuration and startup files"
+path = "chap-updating/35.4.-more-details-about-the-updating-of-configuration-and-startup-files.md"
+
+[[chapter]]
+source = "chap-inst-media.xml"
+dir = "chap-inst-media"
+number = "36"
+title = "Building NetBSD installation media"
+readme = "chap-inst-media/README.md"
+
+[[chapter.section]]
+id = "chap-inst-media-creating-installcd"
+number = "36.1"
+title = "Creating standard installation images with build.sh"
+path = "chap-inst-media/36.1.-creating-standard-installation-images-with-build-sh.md"
+
+[[chapter.section]]
+id = "chap-inst-media-creating-live-images"
+number = "36.2"
+title = "Creating custom live disk images"
+path = "chap-inst-media/36.2.-creating-custom-live-disk-images.md"
+
+[[chapter]]
+source = "appendix.xml"
+dir = "appendix"
+number = "A"
+title = "Information"
+readme = "appendix/README.md"
+
+[[chapter.section]]
+id = "appendix-availability"
+number = "A.1"
+title = "Where to get this document"
+path = "appendix/A.1.-where-to-get-this-document.md"
+
+[[chapter.section]]
+id = "appendix-history"
+number = "A.2"
+title = "Guide history"
+path = "appendix/A.2.-guide-history.md"
+
+[[chapter]]
+source = "ap-contrib.xml"
+dir = "ap-contrib"
+number = "B"
+title = "Contributing to the NetBSD guide"
+readme = "ap-contrib/README.md"
+
+[[chapter.section]]
+id = "ap-contrib-sending-contributions"
+number = "B.1"
+title = "Sending contributions"
+path = "ap-contrib/B.1.-sending-contributions.md"
+
+[[chapter.section]]
+id = "ap-contrib-xmltemplate"
+number = "B.2"
+title = "XML/DocBook template"
+path = "ap-contrib/B.2.-xml-docbook-template.md"
+
+[[chapter]]
+source = "ap-xml.xml"
+dir = "ap-xml"
+number = "C"
+title = "Getting started with XML/DocBook"
+readme = "ap-xml/README.md"
+
+[[chapter.section]]
+id = "ap-xml-whats-xml-docbook"
+number = "C.1"
+title = "What is XML/DocBook"
+path = "ap-xml/C.1.-what-is-xml-docbook.md"
+
+[[chapter.section]]
+id = "ap-xml-installing-tools"
+number = "C.2"
+title = "Installing the necessary tools"
+path = "ap-xml/C.2.-installing-the-necessary-tools.md"
+
+[[chapter.section]]
+id = "ap-xml-using-tools"
+number = "C.3"
+title = "Using the tools"
+path = "ap-xml/C.3.-using-the-tools.md"
+
+[[chapter.section]]
+id = "ap-xml-links"
+number = "C.4"
+title = "Links"
+path = "ap-xml/C.4.-links.md"
+
+[[chapter]]
+source = "ap-ack.xml"
+dir = "ap-ack"
+number = "D"
+title = "Acknowledgements"
+readme = "ap-ack/README.md"
+
+[[chapter.section]]
+id = "ap-ack-original"
+number = "D.1"
+title = "Original acknowledgements"
+path = "ap-ack/D.1.-original-acknowledgements.md"
+
+[[chapter.section]]
+id = "ap-ack-current"
+number = "D.2"
+title = "Current acknowledgements"
+path = "ap-ack/D.2.-current-acknowledgements.md"
+
+[[chapter.section]]
+id = "ap-ack-licenses"
+number = "D.3"
+title = "Licenses"
+path = "ap-ack/D.3.-licenses.md"
+
+[[chapter]]
+source = "ap-biblio.xml"
+dir = "ap-biblio"
+number = "E"
+title = "Bibliography"
+readme = "ap-biblio/README.md"
+section = []

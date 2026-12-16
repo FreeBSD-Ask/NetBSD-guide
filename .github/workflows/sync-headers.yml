@@ -1,0 +1,61 @@
+name: 从 SUMMARY.md 更新一级标题
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-headers
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: 按 SUMMARY.md 同步 H1
+        id: sync
+        shell: bash
+        run: |
+          set -euo pipefail
+          changed=false
+
+          while IFS= read -r line; do
+            title=$(sed -n 's/.*\[\([^]]*\)\].*/\1/p' <<< "$line")
+            path=$(sed -n 's/.*](\([^)]*\)).*/\1/p' <<< "$line")
+            [ -z "$title" ] && continue
+            [ -z "$path" ] && continue
+            case "$path" in
+              *'#'*) continue ;;
+            esac
+            [ -f "$path" ] || continue
+
+            first_line=$(head -n 1 "$path")
+            first_line=${first_line#\#}
+            first_line=$(sed 's/^[[:space:]]*//; s/[[:space:]]*$//' <<< "$first_line")
+            clean_title=$(sed 's/^[[:space:]]*//; s/[[:space:]]*$//' <<< "$title")
+
+            if [ "$first_line" != "$clean_title" ]; then
+              echo "同步 $path：$first_line -> $clean_title"
+              tmp=$(mktemp)
+              printf '# %s\n' "$clean_title" > "$tmp"
+              tail -n +2 "$path" >> "$tmp"
+              mv -f "$tmp" "$path"
+              changed=true
+            fi
+          done < <(grep -E '^[[:space:]]*\* \[' SUMMARY.md)
+
+          if [ "$changed" = true ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "chore: 按 SUMMARY.md 同步一级标题"
+            git push
+          fi

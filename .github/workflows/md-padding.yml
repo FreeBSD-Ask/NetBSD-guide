@@ -1,0 +1,38 @@
+name: md-padding 中西文空格
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  padding:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: 安装 md-padding
+        run: npm install --global md-padding@latest
+
+      - name: 为 Markdown 补充中西文空格
+        shell: bash
+        run: |
+          find . -type f -name '*.md' -not -path './.git/*' -not -path './.work/*' -print0 \
+            | xargs -0 md-padding --ignore-words='-' ':' '>' '=' '<' -f --read-files -i
+
+      - name: 创建或更新 PR
+        uses: peter-evans/create-pull-request@v8
+        with:
+          commit-message: "style: md-padding 补充中西文空格"
+          title: "style: md-padding 补充中西文空格"
+          body: 使用 md-padding 为 Markdown 补充中西文之间的空格。
+          branch: chore/md-padding
+          delete-branch: true

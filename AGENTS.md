@@ -34,7 +34,11 @@
 ├── chap-*/                 # 36 个章节目录，名称沿用源文件英文名
 ├── appendix/ ap-*/         # 附录 A–E
 ├── images/                 # 本地化图片，文件名沿用源名
-├── en/                     # 源 XML 快照（只读）
+├── en/                     # 源 XML 快照（只读，不入库）
+├── source-lock.toml        # 源修订钉：版本、日期、作者、sha256
+├── structure-map.toml      # 源文件到译文文件的映射
+├── tools/nbguide-convert/  # DocBook 转 Markdown 的转换器
+├── tools/nbguide-qa/       # 译文质量与手册页链接检查
 ├── tools/nbguide-sync/     # Rust 同步 CLI
 └── .github/workflows/      # GitBook CI
 ```
@@ -129,8 +133,9 @@
 不做 CI 自动同步。需要同步时人工执行：
 
 ```sh
-# 1. 取回上游 HEAD 快照到临时目录
+# 1. 取回上游 HEAD 快照（大文件较慢，可重试；中途断线用 --resume 续传）
 cargo run --manifest-path tools/nbguide-sync/Cargo.toml -- fetch
+cargo run --manifest-path tools/nbguide-sync/Cargo.toml -- fetch --resume
 
 # 2. 比对修订钉，列出变化文件
 cargo run --manifest-path tools/nbguide-sync/Cargo.toml -- status
@@ -146,8 +151,9 @@ cargo run --manifest-path tools/nbguide-sync/Cargo.toml -- report
 
 ## 7. 质量门与 CI
 
-- 每次提交前运行 markdownlint 与链接检查；CI 亦会执行。
-- CI 工作流：标题同步、目录生成、Markdown 检查、CJK 空格、错别字修正、死链检查、文件名检查、PDF 导出。
+- 每次提交前运行 markdownlint、链接检查与手册页链接检查；CI 亦会执行。
+- Q-A 递归校对：`bash .work/scripts/qa-recursive.sh`，连续两轮全绿方可进入签收。
+- CI 工作流：标题同步、目录生成、Markdown 检查、提交时 Markdown 检查、md-padding、AutoCorrect、死链检查、SUMMARY 结构检查、PDF 导出（仅手动触发）。
 - 修改章节标题只改 `SUMMARY.md`；各文件 H1 由 CI 同步，禁止手改。
 - `mu-lu.md` 由 CI 从 `SUMMARY.md` 复制生成，禁止手改。
 - 文件必须在 `SUMMARY.md` 中被引用；未引用文件视为结构缺陷。
@@ -172,12 +178,18 @@ cargo run --manifest-path tools/nbguide-sync/Cargo.toml -- report
 # 结构检查：SUMMARY.md 引用的文件是否存在
 bash .work/scripts/check-structure.sh
 
+# Q-A 递归校对（连续两轮全绿）
+bash .work/scripts/qa-recursive.sh
+
 # Markdown 检查（需 markdownlint-cli2）
-markdownlint-cli2 "**/*.md"
+markdownlint-cli2 --config .github/.markdownlint.json "**/*.md"
+
+# 手册页链接规范化（需 Rust）
+cargo run --manifest-path tools/Cargo.toml -p nbguide-qa -- --root . fix-man-links
 
 # 死链检查（需 lychee）
 lychee --config .github/lychee.toml .
 
 # 同步工具
-cargo run --manifest-path tools/nbguide-sync/Cargo.toml -- status
+cargo run --manifest-path tools/Cargo.toml -p nbguide-sync -- status
 ```

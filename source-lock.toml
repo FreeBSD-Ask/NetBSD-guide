@@ -1,0 +1,424 @@
+[[file]]
+path = "netbsd.xml"
+origin = "guide"
+rev = "1.28"
+date = "2026/01/02 05:00:48"
+author = "jnemeth"
+sha256 = "9a65f051bb1a0bb83b03dae9df7790b09e61d42c2c84fb86e40f8023cf6412ab"
+tag = "$NetBSD: netbsd.xml,v 1.28 2026/01/02 05:00:48 jnemeth Exp $"
+
+[[file]]
+path = "chapters.ent"
+origin = "guide"
+rev = "1.7"
+date = "2021/05/08 10:25:25"
+author = "nia"
+sha256 = "9778c4f652fb98e12b8bdd3847bd308cdf679c6ce954af55e4ae0d45c3239e06"
+tag = "$NetBSD: chapters.ent,v 1.7 2021/05/08 10:25:25 nia Exp $"
+
+[[file]]
+path = "preface.xml"
+origin = "guide"
+rev = "1.2"
+date = "2009/04/05 03:06:04"
+author = "snj"
+sha256 = "5efd092b92918ed95be35b15cbf2948d7957bec947b9bf8c1569f04c89b6a7d4"
+tag = "$NetBSD: preface.xml,v 1.2 2009/04/05 03:06:04 snj Exp $"
+
+[[file]]
+path = "chap-intro.xml"
+origin = "guide"
+rev = "1.15"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "bc6871efb128b374977a7976d7aac3831ced88d7b570fadd5314247f9237a587"
+tag = "$NetBSD: chap-intro.xml,v 1.15 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-inst.xml"
+origin = "guide"
+rev = "1.18"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "aa1df2b982b11a83e100021e0907872d4cde1f693efc17937b8613601002c0bb"
+tag = "$NetBSD: chap-inst.xml,v 1.18 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-exinst.xml"
+origin = "guide"
+rev = "1.17"
+date = "2023/03/27 12:18:00"
+author = "snj"
+sha256 = "79b4018c61d9cbbbcb07013b9df7fbf87e97f35dd0b9bfa384e36b9cb5e18a33"
+tag = "$NetBSD: chap-exinst.xml,v 1.17 2023/03/27 12:18:00 snj Exp $"
+
+[[file]]
+path = "chap-upgrading.xml"
+origin = "guide"
+rev = "1.16"
+date = "2025/11/03 16:13:56"
+author = "nia"
+sha256 = "37948a06b81d65831cec60f16eefc76920b10dea7e40a16b78774d227f177750"
+tag = "$NetBSD: chap-upgrading.xml,v 1.16 2025/11/03 16:13:56 nia Exp $"
+
+[[file]]
+path = "chap-boot.xml"
+origin = "guide"
+rev = "1.30"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "7ba15a2c254d080722d6ebc4f7b5a14363ea07e936c5ab6e767502df3b0c7543"
+tag = "$NetBSD: chap-boot.xml,v 1.30 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-edit.xml"
+origin = "guide"
+rev = "1.3"
+date = "2023/03/25 17:20:30"
+author = "snj"
+sha256 = "982e3d417111ceb6518b4236df4103a064f13dfa8b46cdf29e33b9700c396120"
+tag = "$NetBSD: chap-edit.xml,v 1.3 2023/03/25 17:20:30 snj Exp $"
+
+[[file]]
+path = "chap-rc.xml"
+origin = "guide"
+rev = "1.10"
+date = "2024/03/28 20:54:00"
+author = "riastradh"
+sha256 = "35ec3dc91a7fa90180dcf64b7614e6b5699536a1ce9bfd2971dfbbacad7be8fc"
+tag = "$NetBSD: chap-rc.xml,v 1.10 2024/03/28 20:54:00 riastradh Exp $"
+
+[[file]]
+path = "chap-cons.xml"
+origin = "guide"
+rev = "1.18"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "ee6646be129b0f1939da82cb9170871630c45010988fc59ea43521004704fe2a"
+tag = "$NetBSD: chap-cons.xml,v 1.18 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-x.xml"
+origin = "guide"
+rev = "1.26"
+date = "2023/02/24 15:51:39"
+author = "gutteridge"
+sha256 = "76af5710d0984e00fa49d7f10612f9fa579c164e362a3294bdad4c8cba79aeab"
+tag = "$NetBSD: chap-x.xml,v 1.26 2023/02/24 15:51:39 gutteridge Exp $"
+
+[[file]]
+path = "chap-audio.xml"
+origin = "guide"
+rev = "1.10"
+date = "2026/09/10 10:21:57"
+author = "nia"
+sha256 = "bea494a30a56ea8c67c810c64e182f42999bbc636313e94b552e91f1dbb0cd0b"
+tag = "$NetBSD: chap-audio.xml,v 1.10 2026/09/10 10:21:57 nia Exp $"
+
+[[file]]
+path = "chap-power.xml"
+origin = "guide"
+rev = "1.4"
+date = "2022/06/14 03:39:00"
+author = "charlotte"
+sha256 = "00a7aa0f8304b2d058a4331b64159300111827ea5a351d4276c8a4115ddbd840"
+tag = "$NetBSD: chap-power.xml,v 1.4 2022/06/14 03:39:00 charlotte Exp $"
+
+[[file]]
+path = "chap-print.xml"
+origin = "guide"
+rev = "1.6"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "cf58c2dcbe5ada8e9412741331483f8fdf16903e556a5a473857d9f1cbdf2724"
+tag = "$NetBSD: chap-print.xml,v 1.6 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-rmmedia.xml"
+origin = "guide"
+rev = "1.12"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "8893514ecbeeef2a3503692f21a1064522341342eb1fa34dbcd7ad7ed050b27b"
+tag = "$NetBSD: chap-rmmedia.xml,v 1.12 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-cgd.xml"
+origin = "guide"
+rev = "1.18"
+date = "2020/10/03 08:53:06"
+author = "nia"
+sha256 = "4e914d0485b538a4b2b97d138f118a399eca85508176818bf688af88fae14ab8"
+tag = "$NetBSD: chap-cgd.xml,v 1.18 2020/10/03 08:53:06 nia Exp $"
+
+[[file]]
+path = "chap-ccd.xml"
+origin = "guide"
+rev = "1.2"
+date = "2010/01/05 23:16:04"
+author = "hubertf"
+sha256 = "876668f0d25b68692018778c121d6fa7e4f3182f610d7457d82b2008cb9415d0"
+tag = "$NetBSD: chap-ccd.xml,v 1.2 2010/01/05 23:16:04 hubertf Exp $"
+
+[[file]]
+path = "chap-rf.xml"
+origin = "guide"
+rev = "1.21"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "53d3bc1369db2362d7e25bb23f93b3c841b2a2180a9ab9703248c5beca538b3f"
+tag = "$NetBSD: chap-rf.xml,v 1.21 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-lvm.xml"
+origin = "guide"
+rev = "1.13"
+date = "2020/03/13 17:03:29"
+author = "snj"
+sha256 = "49057f71a31a6b9355449fb1f7700ff096c1a8e14d1a7e21160b7d2933b796bd"
+tag = "$NetBSD: chap-lvm.xml,v 1.13 2020/03/13 17:03:29 snj Exp $"
+
+[[file]]
+path = "chap-pam.xml"
+origin = "guide"
+rev = "1.6"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "112312c90967c176b94a66447074718fece5dc06196658aafd6c73e8d7743979"
+tag = "$NetBSD: chap-pam.xml,v 1.6 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-tuning.xml"
+origin = "guide"
+rev = "1.15"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "613ee6d6c9a08e9b66b0e89cfaa6055300bba73d9efee4cd11e596916251089f"
+tag = "$NetBSD: chap-tuning.xml,v 1.15 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-veriexec.xml"
+origin = "guide"
+rev = "1.5"
+date = "2024/12/15 18:13:45"
+author = "hgutch"
+sha256 = "2d8cca763118ae1d8eb7582f28b238bf5245606227e8fe44fe4a63198610baf3"
+tag = "$NetBSD: chap-veriexec.xml,v 1.5 2024/12/15 18:13:45 hgutch Exp $"
+
+[[file]]
+path = "chap-bluetooth.xml"
+origin = "guide"
+rev = "1.18"
+date = "2024/03/28 20:54:00"
+author = "riastradh"
+sha256 = "77954b0970b29cbc1dea6bdd5177f3c3136e6c50e02e0e503e6399c8612bf9c1"
+tag = "$NetBSD: chap-bluetooth.xml,v 1.18 2024/03/28 20:54:00 riastradh Exp $"
+
+[[file]]
+path = "chap-misc.xml"
+origin = "guide"
+rev = "1.7"
+date = "2026/10/12 13:46:56"
+author = "nia"
+sha256 = "d08d555fe447c3c746514acb71c238f5f69dc225cdf4131995e1791b078c4c89"
+tag = "$NetBSD: chap-misc.xml,v 1.7 2026/10/12 13:46:56 nia Exp $"
+
+[[file]]
+path = "chap-net-intro.xml"
+origin = "guide"
+rev = "1.11"
+date = "2021/04/17 14:02:00"
+author = "nia"
+sha256 = "0622eea737dbc8af898041cdeb7d094b89c48d12971c50540bc69d909b258f83"
+tag = "$NetBSD: chap-net-intro.xml,v 1.11 2021/04/17 14:02:00 nia Exp $"
+
+[[file]]
+path = "chap-net-practice.xml"
+origin = "guide"
+rev = "1.25"
+date = "2024/02/21 17:06:34"
+author = "gutteridge"
+sha256 = "2af1ee3748ecc84c41609d2d2c936f24fd110bdb80f31d80076c7816ef83c773"
+tag = "$NetBSD: chap-net-practice.xml,v 1.25 2024/02/21 17:06:34 gutteridge Exp $"
+
+[[file]]
+path = "chap-inetd.xml"
+origin = "guide"
+rev = "1.4"
+date = "2026/11/24 05:16:20"
+author = "riastradh"
+sha256 = "aa544ad10358c0387be1bb612996ed88b962a16255a824f4309a81b4d9283cfb"
+tag = "$NetBSD: chap-inetd.xml,v 1.4 2026/11/24 05:16:20 riastradh Exp $"
+
+[[file]]
+path = "chap-dns.xml"
+origin = "guide"
+rev = "1.7"
+date = "2024/03/28 20:54:00"
+author = "riastradh"
+sha256 = "961ea5b4c0202784c08bacc824b7d120bb31c0863defac977726d094f0f6686d"
+tag = "$NetBSD: chap-dns.xml,v 1.7 2024/03/28 20:54:00 riastradh Exp $"
+
+[[file]]
+path = "chap-mail.xml"
+origin = "guide"
+rev = "1.7"
+date = "2024/03/28 20:54:00"
+author = "riastradh"
+sha256 = "a03425e8d9dcd7dcfae75f22fde6ac8f0eabb30ce16ca4c25f05b8e49a448b7b"
+tag = "$NetBSD: chap-mail.xml,v 1.7 2024/03/28 20:54:00 riastradh Exp $"
+
+[[file]]
+path = "chap-carp.xml"
+origin = "guide"
+rev = "1.1"
+date = "2007/06/09 14:30:50"
+author = "dsieger"
+sha256 = "7afcc9347337b5d72b46f413470dbadc43a211eb50a6ecc4e03418b8fb04bb0b"
+tag = "$NetBSD: chap-carp.xml,v 1.1 2007/06/09 14:30:50 dsieger Exp $"
+
+[[file]]
+path = "chap-net-services.xml"
+origin = "guide"
+rev = "1.7"
+date = "2024/03/28 20:54:00"
+author = "riastradh"
+sha256 = "81c63e5d39b2e1e9ad5c2bea2a850daa4df64900da3dec2389468bda1dedfd72"
+tag = "$NetBSD: chap-net-services.xml,v 1.7 2024/03/28 20:54:00 riastradh Exp $"
+
+[[file]]
+path = "chap-virt.xml"
+origin = "guide"
+sha256 = "ccdd9e3a0c2e9bd027acd0573d963a188dc1b0da97242dbcbe0ba258e13f8b37"
+
+[[file]]
+path = "chap-linux.xml"
+origin = "guide"
+rev = "1.10"
+date = "2020/10/14 19:16:15"
+author = "nia"
+sha256 = "1d69268be65764e745a12272321a6236e887369956acddd567254f68a786c7f7"
+tag = "$NetBSD: chap-linux.xml,v 1.10 2020/10/14 19:16:15 nia Exp $"
+
+[[file]]
+path = "chap-fetch.xml"
+origin = "guide"
+rev = "1.33"
+date = "2026/11/03 20:08:48"
+author = "martin"
+sha256 = "010b3d09b62e6bb9161f9c9e485afff48a3fcf705d995271c2d7aec10b17eff8"
+tag = "$NetBSD: chap-fetch.xml,v 1.33 2026/11/03 20:08:48 martin Exp $"
+
+[[file]]
+path = "chap-build.xml"
+origin = "guide"
+rev = "1.13"
+date = "2021/05/04 17:45:50"
+author = "christos"
+sha256 = "fc0405ab2707e9850f0e3c0852888bb2a2d3823066be74e8fb6c66d131b03844"
+tag = "$NetBSD: chap-build.xml,v 1.13 2021/05/04 17:45:50 christos Exp $"
+
+[[file]]
+path = "chap-kernel.xml"
+origin = "guide"
+rev = "1.6"
+date = "2021/04/18 05:58:12"
+author = "nia"
+sha256 = "9f1d6110d14ab3dfeaf4fa4db33804f6beac3eacad9cd32600d4f68c324cb95f"
+tag = "$NetBSD: chap-kernel.xml,v 1.6 2021/04/18 05:58:12 nia Exp $"
+
+[[file]]
+path = "chap-updating.xml"
+origin = "guide"
+rev = "1.16"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "bd0b013206e26283051376d751db6db48b4a0c1ba67a68ffc3290f9d55fda4f9"
+tag = "$NetBSD: chap-updating.xml,v 1.16 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "chap-inst-media.xml"
+origin = "guide"
+rev = "1.5"
+date = "2021/04/18 09:02:46"
+author = "nia"
+sha256 = "fbc0bcbe6bb7c218453d5ca95a9721e90c43dcee0af0b88433dc5f5b14ae64b7"
+tag = "$NetBSD: chap-inst-media.xml,v 1.5 2021/04/18 09:02:46 nia Exp $"
+
+[[file]]
+path = "appendix.xml"
+origin = "guide"
+rev = "1.4"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "160ddcd571e04cf2f010ab4df42d067a9c065a69e0d045c7729d73666225654a"
+tag = "$NetBSD: appendix.xml,v 1.4 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "ap-contrib.xml"
+origin = "guide"
+rev = "1.9"
+date = "2026/05/14 03:25:35"
+author = "riastradh"
+sha256 = "2b216cd1865fd0563a7c05472f75fcadf01b6b8d35d8be33f33fd525983ed4b3"
+tag = "$NetBSD: ap-contrib.xml,v 1.9 2026/05/14 03:25:35 riastradh Exp $"
+
+[[file]]
+path = "ap-xml.xml"
+origin = "guide"
+rev = "1.7"
+date = "2021/12/14 05:47:23"
+author = "reed"
+sha256 = "77d64cb1d003a1aa206bb1a717c1e79d8a2e6db96f0fd9e0303310873cbef1aa"
+tag = "$NetBSD: ap-xml.xml,v 1.7 2021/12/14 05:47:23 reed Exp $"
+
+[[file]]
+path = "ap-ack.xml"
+origin = "guide"
+rev = "1.3"
+date = "2021/04/17 13:41:05"
+author = "nia"
+sha256 = "3b9f038a755ad155449c7d28d42cb1f51af63807d4b9b3be789b2f2a6c37dec6"
+tag = "$NetBSD: ap-ack.xml,v 1.3 2021/04/17 13:41:05 nia Exp $"
+
+[[file]]
+path = "ap-biblio.xml"
+origin = "guide"
+rev = "1.1"
+date = "2007/06/09 14:30:46"
+author = "dsieger"
+sha256 = "93feb8cf551cc7e807fc1e324b53cfc9c2c636bf4d31e6c00726faf1d866401e"
+tag = "$NetBSD: ap-biblio.xml,v 1.1 2007/06/09 14:30:46 dsieger Exp $"
+
+[[file]]
+path = "man-refs.ent"
+origin = "share"
+rev = "1.210"
+date = "2026/09/16 18:58:26"
+author = "martin"
+sha256 = "c674d508d1cfff68f60120b87489192181138534c52e0ee22c3dc01e0adef745"
+tag = "$NetBSD: man-refs.ent,v 1.210 2026/09/16 18:58:26 martin Exp $"
+
+[[file]]
+path = "misc.ent"
+origin = "share"
+rev = "1.128"
+date = "2026/11/03 20:08:49"
+author = "martin"
+sha256 = "40882f0a1b9130889e981c83116c203cf372c4915bc7216c18f0d525ced7a72d"
+tag = "$NetBSD: misc.ent,v 1.128 2026/11/03 20:08:49 martin Exp $"
+
+[[file]]
+path = "pam_app.c"
+origin = "derived"
+sha256 = "6caeba4736dfdd7debb5f94a48cd7fc778662131f2cd1ba0da6fd4dae279e1b4"
+
+[[file]]
+path = "pam_module.c"
+origin = "derived"
+sha256 = "b8e1ea7a2ab326fff20e02057ca09027c31020140a6ee19e9cdd0a048d879e91"
+
+[[file]]
+path = "pam_conv.c"
+origin = "derived"
+sha256 = "eb3e93063ea87534e3185a7f551a162d6e7a1236ff92c41777592529393ca7e3"

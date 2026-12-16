@@ -1,0 +1,40 @@
+name: 从 SUMMARY.md 更新目录
+
+on:
+  push:
+    paths:
+      - SUMMARY.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-mulu
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: 生成 mu-lu.md
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp)
+          sed '1s/^# Table of contents$/# 目录/' SUMMARY.md > "$tmp"
+          if cmp -s "$tmp" mu-lu.md; then
+            echo "mu-lu.md 已是最新。"
+            exit 0
+          fi
+          mv -f "$tmp" mu-lu.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mu-lu.md
+          git commit -m "chore: 从 SUMMARY.md 更新 mu-lu.md [skip ci]"
+          git push

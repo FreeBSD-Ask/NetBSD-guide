@@ -1,0 +1,23 @@
+name: Markdown 语法检查
+
+on:
+  push:
+    paths:
+      - '**/*.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+
+      - name: markdownlint-cli2
+        uses: DavidAnson/markdownlint-cli2-action@v25.1.0
+        with:
+          config: '.github/.markdownlint.json'
+          globs: '**/*.md'

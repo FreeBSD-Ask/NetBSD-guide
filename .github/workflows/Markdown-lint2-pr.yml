@@ -1,0 +1,34 @@
+name: 提交时检查 Markdown 格式
+
+on:
+  pull_request:
+    paths:
+      - '**/*.md'
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: 列出改动的 Markdown 文件
+        id: changed-files
+        uses: tj-actions/changed-files@v47
+        with:
+          files: '**/*.md'
+          separator: ','
+
+      - name: markdownlint-cli2
+        if: steps.changed-files.outputs.any_changed == 'true'
+        uses: DavidAnson/markdownlint-cli2-action@v25.1.0
+        with:
+          config: '.github/.markdownlint.json'
+          globs: ${{ steps.changed-files.outputs.all_changed_files }}
+          separator: ','

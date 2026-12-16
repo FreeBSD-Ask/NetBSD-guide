@@ -1,0 +1,17 @@
+[package]
+name = "nbguide-convert"
+version = "0.1.0"
+description = "Convert the NetBSD Guide DocBook XML snapshot to per-section Markdown skeletons"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1.0"
+regex = "1.11"
+roxmltree = "0.20"
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+
+[lints]
+workspace = true
