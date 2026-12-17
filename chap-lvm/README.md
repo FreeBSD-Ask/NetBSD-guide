@@ -1,8 +1,8 @@
 # 第 17 章 NetBSD 逻辑卷管理器（LVM）配置
 
-NetBSD LVM 允许在 NetBSD 系统上进行逻辑卷管理，其用户界面众所周知，与 Linux LVM2 工具相同。
+NetBSD LVM 可以在 NetBSD 系统上管理逻辑卷，界面与 Linux LVM2 工具相同，为人熟知。
 
-NetBSD LVM 构建在 Linux lvm2tools 与 libdevmapper 之上，并配合一个专为 NetBSD 编写的、BSD 许可的 device-mapper 内核驱动。
+NetBSD LVM 构建在 Linux lvm2tools 与 libdevmapper 之上，并配合一个专为 NetBSD 编写、采用 BSD 许可的 device-mapper 内核驱动。
 
 LVM 驱动允许用户有效且高效地管理可用磁盘空间。来自多块磁盘与分区的空间（称为“物理卷”）可以加入“卷组”，卷组是“逻辑分区”（即逻辑卷）的可用磁盘空间池。
 
@@ -10,7 +10,7 @@ LVM 驱动允许用户有效且高效地管理可用磁盘空间。来自多块�
 
 基本构建块是物理卷。它是一块磁盘，或磁盘的一部分，用于存储数据。
 
-物理卷聚合在一起组成卷组（VG）。通常，卷组用于聚合同一功能单元的存储。因此典型卷组可命名为“Audio”、“Multimedia”或“Documents”。通过以这种功能方式隔离存储需求，同一类型的弹性与冗余会被应用于整个功能单元。
+物理卷聚合在一起组成卷组（VG）。通常，卷组用于聚合同一功能单元的存储。因此典型卷组可命名为“Audio”、“Multimedia”或“Documents”。这样按功能隔离存储需求，同一类型的弹性与冗余就作用于整个功能单元。
 
 设置 LVM 所需步骤如下：
 
