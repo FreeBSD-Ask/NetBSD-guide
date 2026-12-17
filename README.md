@@ -26,7 +26,7 @@
 
 ## 上游同步
 
-- `en/` 保存英文 XML 源快照，只读。
+- 本地工作区保留 `en/` 英文 XML 源快照（不入库，只读），用于逐文件对照。
 - `source-lock.toml` 记录每个源文件的 `$NetBSD$` 修订、日期、作者与 sha256。
 - 同步工具位于 `tools/nbguide-sync/`，仅手动运行；流程见 [AGENTS.md](AGENTS.md)。
 
