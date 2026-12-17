@@ -8,6 +8,6 @@
 - Daniel de Kok，持续贡献新章节、维护现有章节并从事翻译工作。
 - Hiroki Sato，允许我们构建本文档的 PDF 与 PS 版本。
 - Jan Schaumann，维护工作与 www/htdocs 管理。
-- Lubomir Sedlacik，提供 [14.6. 建议与警告](../chap-cgd/14.6.-suggestions-and-warnings.md)中关于将 CGD 用于交换空间的一些细节。
+- Lubomir Sedlacik，在 [14.6. 建议与警告](../chap-cgd/14.6.-suggestions-and-warnings.md)中就 CGD 用于交换空间提供了一些细节。
 - Dag-Erling Smørgrav，撰写[第 18 章 可插拔认证模块（PAM）](../chap-pam/README.md)的文章。随附许可见 [D.3.2. Networks Associates Technology 对 PAM 文章的许可](D.3.-licenses.md)。
 - Florian Stöhr，提供 [14.4. 示例：加密的 CD/DVD](../chap-cgd/14.4.-example-encrypted-cds-dvds.md)。
