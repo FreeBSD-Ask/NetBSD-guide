@@ -6,4 +6,4 @@ NetBSD 使用 `build.sh` 框架构建操作系统内核与整个用户空间，�
 
 开始之前，我们已把源码放在用户主目录的子目录中：`/home/nia/cvs/src`。虽然 `/usr/src` 是 NetBSD 源码的传统位置（如[第 32 章 获取源码](../chap-fetch/README.md)所述），但我们希望以非特权（非 root）用户构建操作系统。
 
-关于 `build.sh` 框架的更详细说明，可以在 Luke Mewburn 与 Matthew Green 的[论文](http://www.mewburn.net/luke/papers/build.sh.pdf)及其 BSDCon 2003 [演讲](http://www.mewburn.net/luke/talks/bsdcon-2003/index.html)中找到，也可参阅 `/usr/src/BUILDING`。
+`build.sh` 框架的更详细说明见 Luke Mewburn 与 Matthew Green 的[论文](http://www.mewburn.net/luke/papers/build.sh.pdf)及其 BSDCon 2003 [演讲](http://www.mewburn.net/luke/talks/bsdcon-2003/index.html)，也可参阅 `/usr/src/BUILDING`。
