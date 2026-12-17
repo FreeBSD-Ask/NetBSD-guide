@@ -10,11 +10,15 @@
 - RFC1331. W. Simpson. 1992. *RFC 1331: The Point-to-Point Protocol (PPP) for the Transmission of Multi-protocol Datagrams over Point-to-Point Links*
 - RFC1332. G. McGregor. 1992. *RFC 1332: The PPP Internet Protocol Control Protocol (IPCP)*
 - RFC1933. R. Gilligan, E. Nordmark. 1996. *RFC 1933: Transition Mechanisms for IPv6 Hosts and Routers*
-- RFC2004. C. Perkins. 1996. *RFC 2003: IP Encapsulation within IP*
+- RFC2004. C. Perkins. 1996. *RFC 2003: IP Encapsulation within IP*[^1]
 - RFC2401. S. Kent, R. Atkinson. 1998. *RFC 2401: Security Architecture for the Internet Protocol*
 - RFC2411. R. Thayer, N. Doraswamy, R. Glenn. 1998. *RFC 2411: IP Security Document Roadmap*
 - RFC2461. T. Narten, E. Nordmark, W. Simpson. 1998. *RFC 2461: Neighbor Discovery for IP Version 6 (IPv6)*
 - RFC2529. B. Carpenter, C. Jung. 1999. *RFC 2529: Transmission of IPv6 over IPv4 Domains without Explicit Tunnels*
 - RFC3024. G. Montenegro. 2001. *RFC 3024: Reverse Tunneling for Mobile IP*
-- RFC3027. M. Holdrege, P. Suresh. 2001. *RFC 3027: Protocol Complications with the IP Network Address Translator*
+- RFC3027. M. Holdrege, P. Suresh. 2001. *RFC 3027: Protocol Complications with the IP Network Address Translator*[^2]
 - RFC3056. B. Carpenter, K. Moore. 2001. *RFC 3056: Connection of IPv6 Domains via IPv4 Clouds*
+
+[^1]: 源文条目编号写作 RFC2004，但所引标题为 RFC 2003；此处保留原文并加注。
+
+[^2]: 源文作者写作 P. Suresh，RFC 3027 的作者应为 P. Srisuresh；此处保留原文并加注。

@@ -54,6 +54,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         r"\[([A-Za-z0-9_.\-]+)\((\d+)\)\]\((?i:https?://man\.netbsd\.org/[^)\s]+)\)",
     )?;
     let man_plain = Regex::new(r"([A-Za-z0-9_.\-]+)\((\d+)\)")?;
+    let any_link = Regex::new(r"\[[^\]]*\]\([^)]*\)")?;
 
     let fix = action == "fix-man-links";
     let mut problem_files = 0usize;
@@ -62,7 +63,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     for path in &files {
         let text = fs::read_to_string(path)?;
-        let (rewritten, count, changed) = rewrite(&text, &man_link, &man_plain, fix);
+        let (rewritten, count, changed) =
+            rewrite(&text, &man_link, &man_plain, &any_link, fix);
         if count > 0 {
             problem_files += 1;
             problems += count;
@@ -146,7 +148,13 @@ fn key(event: &Event) -> String {
 
 /// Rewrite the man-page links in one file. Returns the rewritten text, the
 /// number of rule violations, and the number of edits applied.
-fn rewrite(text: &str, man_link: &Regex, man_plain: &Regex, apply: bool) -> (String, usize, usize) {
+fn rewrite(
+    text: &str,
+    man_link: &Regex,
+    man_plain: &Regex,
+    any_link: &Regex,
+    apply: bool,
+) -> (String, usize, usize) {
     let lines: Vec<&str> = text.split_inclusive('\n').collect();
     let mut events = Vec::new();
     let mut in_fence = false;
@@ -161,12 +169,16 @@ fn rewrite(text: &str, man_link: &Regex, man_plain: &Regex, apply: bool) -> (Str
         }
 
         let mut link_spans = Vec::new();
+        for span in any_link.find_iter(line) {
+            if !in_code(line, span.start()) {
+                link_spans.push((span.start(), span.end()));
+            }
+        }
         for caps in man_link.captures_iter(line) {
             let Some(full) = caps.get(0) else { continue };
             if in_code(line, full.start()) {
                 continue;
             }
-            link_spans.push((full.start(), full.end()));
             events.push(Event {
                 line: idx,
                 start: full.start(),

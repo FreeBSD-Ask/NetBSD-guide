@@ -60,7 +60,7 @@
     * [5.7. 影子密码](chap-boot/5.7.-shadow-passwords.md)
     * [5.8. 修改键盘布局](chap-boot/5.8.-changing-the-keyboard-layout.md)
     * [5.9. 系统时间](chap-boot/5.9.-system-time.md)
-    * [5.10. 安全 Shell（ssh1）](chap-boot/5.10.-secure-shell-ssh1.md)
+    * [5.10. 安全 Shell（ssh(1)）](chap-boot/5.10.-secure-shell-ssh1.md)
     * [5.11. /etc/rc.conf 中的基本配置](chap-boot/5.11.-basic-configuration-in-etc-rc-conf.md)
     * [5.12. 基本网络设置](chap-boot/5.12.-basic-network-settings.md)
     * [5.13. 挂载 CD-ROM](chap-boot/5.13.-mounting-a-cd-rom.md)
@@ -276,7 +276,7 @@
     * [28.3. 启用 CARP 支持](chap-carp/28.3.-enabling-carp-support.md)
     * [28.4. CARP 示例](chap-carp/28.4.-carp-example.md)
     * [28.5. 高级 CARP 配置](chap-carp/28.5.-advanced-carp-configuration.md)
-    * [28.6. 强制主节点故障转移](chap-carp/28.6.-forcing-failover-of-the-master.md)
+    * [28.6. 强制主用主机故障转移](chap-carp/28.6.-forcing-failover-of-the-master.md)
 
 * [第 29 章 网络服务](chap-net-services/README.md)
     * [29.1. 网络文件系统（NFS）](chap-net-services/29.1.-the-network-file-system-nfs.md)

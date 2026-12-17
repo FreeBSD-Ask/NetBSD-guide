@@ -39,4 +39,4 @@ $ cd ..
 $ cvs commit en download 
 ```
 
-不带参数运行 `make` 时，将重新生成所有格式。这是为 NetBSD.org 网站构建指南的默认方式。
+不带参数运行 `make` 时，会重新生成所有格式。这是为 NetBSD.org 网站构建指南的默认方式。
