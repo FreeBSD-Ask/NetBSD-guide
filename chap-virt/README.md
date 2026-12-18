@@ -6,4 +6,4 @@
 
 NetBSD 支持的其他虚拟机监控程序包括 [Intel HAXM](https://github.com/intel/haxm)（也与 QEMU 配合使用）以及设计相当不同的 [Xen](https://wiki.NetBSD.org/ports/xen/howto/)。
 
-现代操作系统作为虚拟机客户机运行时，通常希望使用半虚拟化 I/O，而不是让 QEMU 模拟真实硬件设备。在 NetBSD 上，这由 [virtio(4)](https://man.netbsd.org/virtio.4) 驱动支持。
+现代操作系统作为虚拟机客户机运行时，通常希望使用半虚拟化 I/O，而不是让 QEMU 模拟真实硬件设备。在 NetBSD 上，这由 [virtio(4)](https://man.netbsd.org/virtio.4) 驱动程序支持。

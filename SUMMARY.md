@@ -91,7 +91,7 @@
     * [9.5. 启动 X](chap-x/9.5.-starting-x.md)
     * [9.6. 自定义 X](chap-x/9.6.-customizing-x.md)
     * [9.7. 其他窗口管理器或桌面环境](chap-x/9.7.-other-window-managers-or-desktop-environments.md)
-    * [9.8. 使用 xdm 进行图形登录](chap-x/9.8.-graphical-login-with-xdm.md)
+    * [9.8. 使用 xdm 图形登录](chap-x/9.8.-graphical-login-with-xdm.md)
     * [9.9. 使用多个或远程 X 服务器](chap-x/9.9.-using-multiple-or-remote-x-servers.md)
     * [9.10. 延伸资源](chap-x/9.10.-further-resources.md)
 
@@ -101,7 +101,7 @@
     * [10.3. 伪音频设备](chap-audio/10.3.-pseudo-audio-devices.md)
     * [10.4. 录音与播放命令](chap-audio/10.4.-recording-and-playback-commands.md)
     * [10.5. MIDI 支持](chap-audio/10.5.-midi-support.md)
-    * [10.6. Intel 高清晰度音频设备](chap-audio/10.6.-intel-hd-audio-devices.md)
+    * [10.6. Intel HD Audio 设备](chap-audio/10.6.-intel-hd-audio-devices.md)
 
 * [第 11 章 电源管理](chap-power/README.md)
     * [11.1. 基本电源管理命令](chap-power/11.1.-basic-power-management-commands.md)
@@ -138,7 +138,7 @@
 
 * [第 14 章 加密设备驱动程序（CGD）](chap-cgd/README.md)
     * [14.1. 概述](chap-cgd/14.1.-overview.md)
-    * [14.2. CGD 系统的组成部分](chap-cgd/14.2.-components-of-the-crypto-graphic-disk-system.md)
+    * [14.2. CGD 的组成部分](chap-cgd/14.2.-components-of-the-crypto-graphic-disk-system.md)
     * [14.3. 示例：加密你的磁盘](chap-cgd/14.3.-example-encrypting-your-disk.md)
     * [14.4. 示例：加密的 CD/DVD](chap-cgd/14.4.-example-encrypted-cds-dvds.md)
     * [14.5. 示例：加密的 iSCSI 设备](chap-cgd/14.5.-example-encrypted-iscsi-devices.md)
@@ -185,7 +185,7 @@
 
 * [第 19 章 调优 NetBSD](chap-tuning/README.md)
     * [19.1. 简介](chap-tuning/19.1.-introduction.md)
-    * [19.2. 调优考虑](chap-tuning/19.2.-tuning-considerations.md)
+    * [19.2. 调优考虑因素](chap-tuning/19.2.-tuning-considerations.md)
     * [19.3. 可视化监控工具](chap-tuning/19.3.-visual-monitoring-tools.md)
     * [19.4. 监控工具](chap-tuning/19.4.-monitoring-tools.md)
     * [19.5. 网络工具](chap-tuning/19.5.-network-tools.md)
@@ -241,7 +241,7 @@
     * [24.5. 使用 NPF 设置 Internet 网关](chap-net-practice/24.5.-setting-up-an-internet-gateway-with-npf.md)
     * [24.6. 设置网络桥接设备](chap-net-practice/24.6.-setting-up-a-network-bridge-device.md)
     * [24.7. 确保接口按正确顺序初始化](chap-net-practice/24.7.-ensuring-interfaces-are-initialized-in-the-correct-order.md)
-    * [24.8. 一些有用的命令](chap-net-practice/24.8.-some-useful-commands.md)
+    * [24.8. 常用命令](chap-net-practice/24.8.-some-useful-commands.md)
 
 * [第 25 章 Internet 超级服务器 inetd](chap-inetd/README.md)
     * [25.1. 概述](chap-inetd/25.1.-overview.md)
@@ -326,7 +326,7 @@
     * [35.1. 手动构建与更新步骤](chap-updating/35.1.-manual-build-and-update-procedure.md)
     * [35.2. 使用 sysinst](chap-updating/35.2.-using-sysinst.md)
     * [35.3. 使用 sysbuild 与 sysupgrade](chap-updating/35.3.-using-sysbuild-and-sysupgrade.md)
-    * [35.4. 配置文件与启动文件更新的更多细节](chap-updating/35.4.-more-details-about-the-updating-of-configuration-and-startup-files.md)
+    * [35.4. 配置文件与启动文件更新细节](chap-updating/35.4.-more-details-about-the-updating-of-configuration-and-startup-files.md)
 
 * [第 36 章 构建 NetBSD 安装介质](chap-inst-media/README.md)
     * [36.1. 使用 build.sh 创建标准安装镜像](chap-inst-media/36.1.-creating-standard-installation-images-with-build-sh.md)
@@ -334,12 +334,12 @@
 
 ## 附录
 
-* [附录 A 信息](appendix/README.md)
+* [附录 A 获取信息](appendix/README.md)
     * [A.1. 在哪里获取本文档](appendix/A.1.-where-to-get-this-document.md)
     * [A.2. 指南历史](appendix/A.2.-guide-history.md)
 
 * [附录 B 为 NetBSD 指南做贡献](ap-contrib/README.md)
-    * [B.1. 发送贡献](ap-contrib/B.1.-sending-contributions.md)
+    * [B.1. 提交贡献](ap-contrib/B.1.-sending-contributions.md)
     * [B.2. XML/DocBook 模板](ap-contrib/B.2.-xml-docbook-template.md)
 
 * [附录 C XML/DocBook 入门](ap-xml/README.md)

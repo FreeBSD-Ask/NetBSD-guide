@@ -2,4 +2,4 @@
 
 在电源管理方面，NetBSD 支持传感器监控（包括电池状态、CPU 温度等）、CPU 频率调整、设备低功耗模式、硬件关机，以及某些硬件上的睡眠（挂起到 RAM）。
 
-NetBSD 的电源管理主要通过 [acpi(4)](https://man.netbsd.org/acpi.4)（高级配置与电源接口）支持实现，不过许多其他非 ACPI 硬件也支持传感器。
+NetBSD 的电源管理主要通过 [acpi(4)](https://man.netbsd.org/acpi.4)（高级配置与电源接口）实现，不过许多其他非 ACPI 硬件也支持传感器。

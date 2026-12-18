@@ -42,6 +42,7 @@
 | console | 控制台 | |
 | controller | 控制器 | |
 | cross-compile | 交叉编译 | |
+| CVS | 并发版本系统 | 保留英文，首现注中文 |
 | daemon | 守护进程 | |
 | debug | 调试 | |
 | desktop | 桌面 | |
@@ -82,15 +83,22 @@
 | installation media | 安装介质 | |
 | interface | 接口 | |
 | interrupt | 中断 | |
+| Intel HD Audio | Intel HD Audio | 保留英文 |
 | journaling | 日志式 | |
 | kernel | 内核 | |
 | kernel module | 内核模块 | |
 | key | 密钥 | |
 | keyboard | 键盘 | |
 | link | 链接 | |
+| live image | 预装镜像 | 首次出现写作“预装（live）镜像” |
 | login | 登录 | |
 | logout | 注销 | |
+| LFS | 日志式文件系统 | |
 | LVM | LVM | 保留英文 |
+| LV | LV | 逻辑卷，保留英文 |
+| PE | PE | 物理盘区，保留英文 |
+| PV | PV | 物理卷，保留英文 |
+| VG | VG | 卷组，保留英文 |
 | MAC address | MAC 地址 | |
 | manual page | 手册页 | |
 | master host | 主用主机 | CARP 语境 |
@@ -111,7 +119,7 @@
 | PAM | PAM | 保留英文 |
 | parameter | 参数 | |
 | partition | 分区 | |
-| passphrase | 口令短语 | |
+| passphrase | 通行短语 | |
 | password | 密码 | |
 | patch | 补丁 | |
 | permission | 权限 | |
@@ -138,6 +146,7 @@
 | serial console | 串行控制台 | |
 | service | 服务 | |
 | shell | shell | 保留英文 |
+| scrollback | 向上滚动 | 控制台历史回看 |
 | signature | 签名 | |
 | snapshot | 快照 | |
 | socket | 套接字 | |
