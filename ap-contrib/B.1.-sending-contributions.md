@@ -1,4 +1,4 @@
-# B.1. 发送贡献
+# B.1. 提交贡献
 
 NetBSD 指南的源码可在 CVS 的 [htdocs/docs/guide](https://cvsweb.NetBSD.org/bsdweb.cgi/htdocs/docs/guide/) 中找到。
 
