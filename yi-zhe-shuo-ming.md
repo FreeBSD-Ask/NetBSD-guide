@@ -55,8 +55,16 @@
 | disklabel | disklabel | 保留英文；首现可注“磁盘标签” |
 | distribution sets | 发行套件 | |
 | DNS | DNS | 保留英文；中文说明用“域名系统” |
+| authoritative | 权威 | DNS 语境 |
 | driver | 驱动程序 | |
-| emulation | 模拟 | |
+| forwarder | 转发器 | DNS 语境 |
+| iterative query | 迭代查询 | DNS 语境 |
+| name server | 名称服务器 | |
+| recursive query | 递归查询 | DNS 语境 |
+| referral | 委派 | DNS 语境；与 delegation 同义 |
+| resource record | 资源记录 | DNS 语境，首现可注 RR |
+| root name server | 根名称服务器 | DNS 语境 |
+| zone | 区 | DNS 语境，不用“区域” |
 | emulator | 模拟器 | |
 | encryption | 加密 | |
 | environment variable | 环境变量 | |
@@ -98,6 +106,10 @@
 | LV | LV | 逻辑卷，保留英文 |
 | PE | PE | 物理盘区，保留英文 |
 | PV | PV | 物理卷，保留英文 |
+| PAM | PAM | 保留英文 |
+| PAM module | PAM 模块 | |
+| policy | 策略 | PAM 语境 |
+| token | 令牌 | PAM 语境 |
 | VG | VG | 卷组，保留英文 |
 | MAC address | MAC 地址 | |
 | manual page | 手册页 | |
@@ -116,7 +128,6 @@
 | option | 选项 | |
 | package | 软件包 | |
 | packet | 数据包 | |
-| PAM | PAM | 保留英文 |
 | parameter | 参数 | |
 | partition | 分区 | |
 | passphrase | 通行短语 | |
